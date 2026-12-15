@@ -569,3 +569,4 @@ dl.od-tot .t{font-weight:700;font-size:14px;color:#111827;border-top:1px solid #
 .od-crumb>div{display:block}
 .od-crumb>div b{display:block}
 @media (max-width:900px){.ag-b{grid-template-columns:1fr!important}}
+.docu{transform:none!important}
