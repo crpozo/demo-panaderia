@@ -1,0 +1,347 @@
+<!-- ================= SITIO ================= -->
+<div id="sitio">
+  <div hidden><span id="estadoHorno"></span></div>
+  <header class="nv"><div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Panificadora Ambato, inicio"><svg><use href="#logo"/></svg><span>panificadora<b>AMBATO</b></span></a>
+    <nav aria-label="Principal" id="nvNav"><a href="#inicio">Inicio</a><a href="#menu">Menú</a><a href="#temporada">Temporada</a><a href="#empresas">Empresas</a><a href="#locales">Locales</a><a href="#nosotros">Nosotros</a></nav>
+    <div class="nv-der">
+      <button class="icbtn" aria-label="Mi cuenta" id="cuentaBtn"><svg class="ic"><use href="#i-user"/></svg></button>
+      <button class="nv-carro" id="abrirCarrito" aria-label="Abrir mi pedido"><svg class="ic"><use href="#i-cart"/></svg><span id="carroTotal" class="num">$0,00</span><i id="cuenta">0</i></button>
+      <button class="icbtn nv-menu" id="menuBtn" aria-label="Abrir menú" aria-expanded="false"><svg class="ic"><use href="#i-list"/></svg></button>
+    </div>
+  </div></header>
+
+  <main>
+  <!-- ---------- INICIO ---------- -->
+  <div data-page="inicio">
+    <section class="h2ero"><div class="wrap">
+      <div class="h2-txt">
+        <h1>Pan de Pinllo, horneado hoy.</h1>
+        <p>Tres hornadas al día: 06:00, 10:00 y 14:00. Entrega en Quito en 45 minutos o retiro sin fila en 45 locales.</p>
+        <div class="h2-btns"><a class="bt" href="#menu">Pedir ahora</a><button class="bt out" data-chat>Pedir por WhatsApp</button></div>
+        <div class="h2-thumbs">
+          <div class="th"><img src="img/cachito.jpg" alt="Cachito de mantequilla"><button data-add="cachito" aria-label="Agregar cachito de mantequilla">+</button></div>
+          <div class="th t2"><img src="img/torta.jpg" alt="Tres leches"><button data-add="torta" aria-label="Agregar tres leches">+</button></div>
+        </div>
+      </div>
+      <div class="h2-img">
+        <i class="b1"></i><i class="b2"></i><i class="b3"></i>
+        <img src="img/hero.jpg" alt="Canasta de pan de Pinllo recién horneado">
+        <div class="h2-card"><b>Pan de Pinllo</b><span>Recién salido del horno</span><div><strong class="num">$0,35</strong><button data-add="pinllo" aria-label="Agregar pan de Pinllo">+</button></div></div>
+      </div>
+    </div></section>
+
+    <section class="sec"><div class="wrap duo">
+      <div class="blob"><i class="b1"></i><i class="b2"></i><img src="img/manos.jpg" alt="Manos de panadero formando bollos de masa"></div>
+      <div class="duo-txt">
+        <h2>Hecho a mano, como en Pinllo</h2>
+        <p>En la parroquia de Pinllo, en lo alto de Ambato, el pan se amasa a mano y se hornea en leña desde hace más de cien años. Esa receta es la que llevamos cada mañana a nuestros 45 locales de Quito y los valles desde 2001.</p>
+        <a class="bt out" href="#nosotros">Nuestra historia</a>
+      </div>
+      <svg class="trigo t-der" viewBox="0 0 120 300" aria-hidden="true"><use href="#trigo"/></svg>
+    </div></section>
+
+    <section class="sec"><div class="wrap">
+      <h2 class="cen">¿Por qué Ambato?</h2>
+      <div class="why">
+        <div class="wc"><span class="wi"><svg class="ic"><use href="#i-chat"/></svg></span><h3>Pedir es fácil</h3><p>Escríbenos como a tu panadería de siempre. Tomamos tu pedido por la web o por WhatsApp a cualquier hora.</p><button class="lk" data-chat>Pedir por chat</button></div>
+        <div class="wc mid"><span class="wi"><svg class="ic"><use href="#i-truck"/></svg></span><h3>Entrega en 45 minutos</h3><p>Sale del horno y va directo a tu puerta, en Quito y los valles. Envío gratis desde $15.</p><a class="lk" href="#entregas">Ver cobertura</a></div>
+        <div class="wc"><span class="wi"><svg class="ic"><use href="#i-flame"/></svg></span><h3>Tres hornadas al día</h3><p>A las 06:00, 10:00 y 14:00. Lo que llega a tu mesa se horneó hoy, nunca ayer.</p><a class="lk" href="#menu">Ver el menú</a></div>
+      </div>
+    </div></section>
+
+    <section class="sec"><div class="wrap">
+      <h2 class="cen">Lo mejor de la vitrina</h2>
+      <p class="cen-p">Los seis que más salen esta semana. Agrega desde aquí o pídelo por chat: el pedido es el mismo.</p>
+      <div class="deals" id="gridHome"></div>
+      <p class="cen-p" style="margin-top:44px"><a class="bt out" href="#menu">Ver todo el menú</a></p>
+    </div><svg class="trigo t-izq" viewBox="0 0 120 300" aria-hidden="true"><use href="#trigo"/></svg></section>
+
+    <section class="sec"><div class="wrap duo inv">
+      <div class="duo-txt">
+        <span class="mini-k">Hasta el 30 de noviembre</span>
+        <h2>Guagua morada, con su colada</h2>
+        <p>Masa morada con relleno de mora y un litro de colada recién hecha, con mortiño, piña, naranjilla y especias.</p>
+        <div class="h2-btns"><button class="bt" data-combo="guagua:4,colada:1">Combo 4 guaguas + colada · $10,50</button><a class="bt out" href="#temporada">Ver temporada</a></div>
+      </div>
+      <div class="blob mor"><i class="b1"></i><i class="b2"></i><img src="img/finados.jpg" alt="Guaguas de pan moradas con colada morada"></div>
+    </div></section>
+
+    <section class="sec car-sec">
+      <h2 class="cen">Pide como le escribes a tu panadería</h2>
+      <div class="car" id="car">
+        <div class="car-track" id="carTrack">
+          <article class="cc"><span class="q">”</span><p>«Una docena de pan de Pinllo para las 7, por favor.»</p><small>Espiga lo anota, te dice el total y lo deja agendado para la hora que pidas.</small><b>Pedido en un mensaje</b><i>WhatsApp · 24/7</i></article>
+          <article class="cc"><span class="q">”</span><p>«¿Hacen entregas en Cumbayá?»</p><small>Te responde al instante con el tiempo de llegada y el costo de envío a tu sector.</small><b>Cobertura y tiempos</b><i>Respuesta en segundos</i></article>
+          <article class="cc"><span class="q">”</span><p>«Necesito 300 refrigerios para el viernes.»</p><small>Recibes la cotización en el momento y se reserva el cupo de horno hasta que confirmes.</small><b>Pedidos para empresas</b><i>Con factura electrónica</i></article>
+          <article class="cc"><span class="q">”</span><p>«¿Dónde está mi pedido?»</p><small>Te dice en qué paso va y quién te lo lleva, sin esperar a que alguien conteste.</small><b>Seguimiento</b><i>En cada paso</i></article>
+        </div>
+      </div>
+      <div class="car-ctl"><button id="carPrev" aria-label="Anterior">‹</button><button id="carNext" class="os" aria-label="Siguiente">›</button></div>
+      <p class="cen-p" style="margin-top:22px"><button class="bt" data-chat>Probar el chat de pedidos</button></p>
+    </section>
+  </div>
+
+  <!-- ---------- MENÚ ---------- -->
+  <div data-page="menu" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Menú</span><h1>Toda la vitrina</h1><p>Dieciséis productos horneados hoy. Toca cualquiera para ver ingredientes y alérgenos.</p></div></section>
+    <section class="sec" style="padding-top:36px"><div class="wrap">
+      <div class="tools">
+        <label class="tl-busca"><svg class="ic"><use href="#i-search"/></svg><input id="buscar" type="search" placeholder="Buscar pan, tortas, combos…" aria-label="Buscar productos"></label>
+        <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+        <label class="tl-orden">Ordenar <select id="orden"><option value="pop">Más pedidos</option><option value="asc">Menor precio</option><option value="desc">Mayor precio</option></select></label>
+      </div>
+      <div class="deals" id="grid"></div>
+    </div></section>
+  </div>
+
+  <!-- ---------- TEMPORADA ---------- -->
+  <div data-page="temporada" hidden>
+    <section class="pg-head mor"><div class="wrap"><span class="mini-k">Temporada de finados</span><h1>Guaguas de pan y colada morada</h1><p>Disponibles hasta el 30 de noviembre en todos los locales y a domicilio.</p></div></section>
+    <section class="sec"><div class="wrap duo">
+      <div class="blob mor"><i class="b1"></i><i class="b2"></i><img src="img/finados.jpg" alt="Guaguas de pan moradas con colada morada"></div>
+      <div class="duo-txt">
+        <h2>Una tradición que se comparte</h2>
+        <p>Cada 2 de noviembre, en el Día de los Difuntos, las familias ecuatorianas se reúnen alrededor de la colada morada y las guaguas de pan. Nuestra guagua lleva masa morada de mora y mortiño, y va rellena de mermelada de mora.</p>
+        <button class="bt" data-combo="guagua:4,colada:1">Combo 4 guaguas + colada · $10,50</button>
+      </div>
+    </div></section>
+    <section class="sec" style="padding-top:20px"><div class="wrap">
+      <h2 class="cen">Productos de temporada</h2>
+      <div class="deals two" id="gridTemp"></div>
+      <div class="avisos">
+        <div><b>Pedidos grandes</b><span>Más de 50 guaguas con 24 horas de anticipación. <a href="#empresas">Cotiza para tu empresa</a>.</span></div>
+        <div><b>Sin relleno</b><span>Las hacemos bajo pedido con 2 horas de anticipación. Pídelas por chat.</span></div>
+        <div><b>Conservación</b><span>La colada dura 3 días refrigerada. Las guaguas, mejor el mismo día.</span></div>
+      </div>
+    </div></section>
+  </div>
+
+  <!-- ---------- EMPRESAS ---------- -->
+  <div data-page="empresas" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Empresas y eventos</span><h1>Para tu oficina o tu evento</h1><p>Coffee breaks, desayunos y celebraciones. Arma tu cotización en un minuto.</p></div></section>
+    <section class="sec" style="padding-top:44px"><div class="wrap">
+      <div class="emp2" style="margin-top:0">
+        <div class="blob"><i class="b1"></i><i class="b2"></i><img src="img/coffee.jpg" alt="Mesa de coffee break con bandejas de pan, café y jugo"></div>
+        <div class="cotiza">
+          <div class="campos">
+            <label class="campo" for="cTipo">Tipo de servicio
+              <select id="cTipo"><option value="coffee">Coffee break</option><option value="desayuno">Desayuno de oficina</option><option value="evento">Evento / celebración</option></select></label>
+            <label class="campo" for="cPers">Personas: <span id="cPersV" class="num">40</span>
+              <input id="cPers" type="range" min="10" max="300" step="5" value="40"></label>
+            <label class="campo" for="cFrec">Frecuencia
+              <select id="cFrec"><option value="1">Una sola vez</option><option value="0.93">Semanal (7 % menos)</option><option value="0.88">Diario (12 % menos)</option></select></label>
+            <label class="campo" for="cEnt">Entrega
+              <select id="cEnt"><option value="0">Retiro en local</option><option value="6">En mi oficina</option></select></label>
+          </div>
+          <div class="resumen">
+            <ul id="cLineas"></ul>
+            <div class="total"><span>Total</span><span id="cTotal" class="num"></span></div>
+            <div class="nota" id="cNota"></div>
+            <div class="dos">
+              <label class="campo" for="cEmp">Empresa<input id="cEmp" type="text" placeholder="Nombre de tu empresa"></label>
+              <label class="campo" for="cTel">WhatsApp de contacto<input id="cTel" type="tel" placeholder="09 9999 9999"></label>
+            </div>
+            <button class="bt" id="cEnviar">Solicitar esta cotización</button>
+            <div class="okmsg" id="cOk" hidden></div>
+          </div>
+        </div>
+      </div>
+      <div class="why" style="margin-top:80px">
+        <div class="wc"><span class="wi"><svg class="ic"><use href="#i-card"/></svg></span><h3>Factura electrónica</h3><p>Emitimos factura a nombre de tu empresa con cada entrega o consolidada a fin de mes.</p></div>
+        <div class="wc mid"><span class="wi"><svg class="ic"><use href="#i-clock"/></svg></span><h3>Entrega puntual</h3><p>Fijamos ruta y hora para tu oficina. Si vamos tarde, te avisamos antes de que tengas que preguntar.</p></div>
+        <div class="wc"><span class="wi"><svg class="ic"><use href="#i-list"/></svg></span><h3>Menú a tu medida</h3><p>Opciones integrales, sin azúcar y vegetarianas. Cuéntanos qué necesita tu equipo.</p><button class="lk" data-chat>Hablar con un asesor</button></div>
+      </div>
+    </div></section>
+  </div>
+
+  <!-- ---------- LOCALES ---------- -->
+  <div data-page="locales" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Locales</span><h1>Encuentra tu local</h1><p>45 locales en Quito y los valles, abiertos de lunes a domingo de 06:30 a 20:30. Este mapa muestra 16.</p></div></section>
+    <section class="sec" style="padding-top:44px"><div class="wrap">
+      <div class="loc">
+        <div class="loc-lista" id="locLista"></div>
+        <div class="mapa" id="mapa">
+          <div id="mapBox"></div>
+          <div class="mz"><button id="mzMas" aria-label="Acercar">+</button><button id="mzMenos" aria-label="Alejar">−</button></div>
+          <button class="mtodo" id="mzTodo">Ver todos los locales</button>
+          <div class="ficha"><img src="img/store.jpg" alt="Interior de un local con vitrinas de pan"><div id="locFicha"></div></div>
+          <span class="mcred">Mapa ilustrativo</span>
+        </div>
+      </div>
+      <div class="avisos">
+        <div><b>Retiro sin fila</b><span>Pide por la web o por chat y tu pedido te espera listo en 15 minutos.</span></div>
+        <div><b>Pan caliente</b><span>Las hornadas salen a las 06:00, 10:00 y 14:00 en todos los locales.</span></div>
+        <div><b>¿Quieres uno cerca?</b><span>Cuéntanos tu sector en <a href="#ayuda">contacto</a> y lo sumamos a la lista.</span></div>
+      </div>
+    </div></section>
+  </div>
+
+  <!-- ---------- NOSOTROS ---------- -->
+  <div data-page="nosotros" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Nosotros</span><h1>Hecho a mano, como en Pinllo</h1><p>Pan ambateño en Quito desde 2001.</p></div></section>
+    <section class="sec"><div class="wrap duo">
+      <div class="blob"><i class="b1"></i><i class="b2"></i><img src="img/manos.jpg" alt="Manos de panadero formando bollos de masa"></div>
+      <div class="duo-txt">
+        <h2>La receta viene de lejos</h2>
+        <p>En la parroquia de Pinllo, en lo alto de Ambato, el pan se amasa a mano y se hornea en leña desde hace más de cien años. Corteza firme, miga suave y un toque de manteca: así se reconoce.</p>
+        <p style="margin-top:-10px">Esa es la receta que llevamos cada mañana a nuestros locales de Quito y los valles. No cambiamos la fórmula; cambiamos la forma de hacértela llegar.</p>
+      </div>
+    </div></section>
+    <section class="sec" style="padding-block:20px"><div class="wrap"><div class="cifras2">
+      <div><b>2001</b><span>Año en que abrimos en Quito</span></div>
+      <div><b>+100</b><span>Años de tradición del pan de Pinllo</span></div>
+      <div><b>3</b><span>Hornadas frescas cada día</span></div>
+      <div><b>45</b><span>Locales en Quito y los valles</span></div>
+    </div></div></section>
+    <section class="sec"><div class="wrap duo inv">
+      <div class="duo-txt">
+        <h2>El horno manda el horario</h2>
+        <p>El día empieza a las cuatro de la mañana, cuando se enciende el horno. A las seis sale la primera hornada y media hora después abrimos las puertas. Repetimos a las diez y a las dos para que el pan nunca sea el de ayer.</p>
+        <div class="h2-btns"><a class="bt" href="#menu">Ver el menú</a><a class="bt out" href="#trabajo">Trabaja con nosotros</a></div>
+      </div>
+      <div class="blob sol"><i class="b1"></i><i class="b2"></i><img src="img/horno.jpg" alt="Pan entrando a un horno de leña"></div>
+    </div></section>
+  </div>
+
+  <!-- ---------- ENTREGAS ---------- -->
+  <div data-page="entregas" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Entregas</span><h1>Del horno a tu puerta</h1><p>Entregamos en Quito, Cumbayá y el Valle de los Chillos, todos los días de 06:30 a 20:30.</p></div></section>
+    <section class="sec" style="padding-top:50px"><div class="wrap duo">
+      <div class="blob sol"><i class="b1"></i><i class="b2"></i><img src="img/entrega.jpg" alt="Entrega de una funda de pan en la puerta de una casa"></div>
+      <div class="duo-txt">
+        <h2>Cómo funciona</h2>
+        <ol class="pasos">
+          <li><div><b>Pides por la web o por WhatsApp</b><span>Si es de noche, queda agendado para la primera hornada.</span></div></li>
+          <li><div><b>Lo armamos con el pan que acaba de salir</b><span>Tu pedido entra a la cola del local más cercano.</span></div></li>
+          <li><div><b>Te avisamos en cada paso</b><span>Recibes el enlace de seguimiento y el nombre de quien te lo lleva.</span></div></li>
+        </ol>
+      </div>
+    </div></section>
+    <section class="sec" style="padding-top:10px"><div class="wrap dosc">
+      <div class="rastreo">
+        <b>¿Cuándo llega a mi sector?</b>
+        <select id="sector" aria-label="Sector de entrega" style="margin-top:12px">
+          <option value="">Elige tu sector</option>
+          <option value="35|2">Ponceano</option><option value="40|2">Carcelén</option><option value="30|2">La Carolina</option><option value="30|2">Iñaquito</option>
+          <option value="35|2">El Batán</option><option value="45|2.5">Centro Histórico</option><option value="50|3">Cumbayá</option><option value="55|3">Valle de los Chillos</option>
+        </select>
+        <p id="envioRes" style="margin-top:12px;font-size:.9rem">Dinos tu sector y te decimos cuándo llega.</p>
+      </div>
+      <div class="rastreo" id="rastreo">
+        <b>Rastrea tu pedido</b>
+        <form id="rastForm" style="margin-top:12px"><input id="rastInput" type="text" placeholder="Número de pedido, ej. 281041" aria-label="Número de pedido" inputmode="numeric"><button class="bt" type="submit">Buscar</button></form>
+        <div id="rastRes"></div>
+      </div>
+    </div></section>
+  </div>
+
+  <!-- ---------- AYUDA ---------- -->
+  <div data-page="ayuda" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Ayuda</span><h1>¿En qué te ayudamos?</h1><p>Revisa las preguntas frecuentes o escríbenos. Respondemos en minutos.</p></div></section>
+    <section class="sec" style="padding-top:50px"><div class="wrap dosc">
+      <div id="faq">
+        <h2 style="font-size:1.7rem">Preguntas frecuentes</h2>
+        <div style="margin-top:14px">
+        <details open><summary>¿Hasta qué hora puedo pedir para hoy?</summary><p>Recibimos pedidos a domicilio hasta las 19:45. Después de esa hora tu pedido queda agendado para la primera hornada del día siguiente, a partir de las 06:30.</p></details>
+        <details><summary>¿Cuánto cuesta el envío?</summary><p>Desde $2,00 según tu sector. Es gratis en pedidos desde $15.</p></details>
+        <details><summary>¿Cómo puedo pagar?</summary><p>Con tarjeta mediante un enlace de pago seguro, por transferencia o DeUna, o en efectivo al recibir.</p></details>
+        <details><summary>¿Puedo programar un pedido para otro día?</summary><p>Sí. En el paso de entrega eliges el día y la franja horaria. Para tortas enteras y pedidos de más de 50 unidades pedimos 24 horas de anticipación.</p></details>
+        <details><summary>¿Emiten factura?</summary><p>Sí, factura electrónica. Ingresa tus datos al confirmar el pedido y te llega al correo.</p></details>
+        <details><summary>Mi pedido llegó incompleto, ¿qué hago?</summary><p>Escríbenos por el chat con tu número de pedido. Reponemos lo que falte en el siguiente envío o te devolvemos el valor.</p></details>
+        </div>
+      </div>
+      <div id="contacto">
+        <h2 style="font-size:1.7rem">Escríbenos</h2>
+        <form class="frm" id="contForm">
+          <label class="campo" for="ctNom">Nombre<input id="ctNom" type="text" required></label>
+          <label class="campo" for="ctTel">Celular o correo<input id="ctTel" type="text" required></label>
+          <label class="campo" for="ctMot">Motivo<select id="ctMot"><option>Consulta</option><option>Reclamo</option><option>Sugerencia</option><option>Quiero un local cerca</option></select></label>
+          <label class="campo" for="ctMsg">Mensaje<textarea id="ctMsg" rows="4" required></textarea></label>
+          <button class="bt" type="submit">Enviar mensaje</button>
+          <div class="okmsg" id="ctOk" hidden></div>
+        </form>
+        <p style="font-size:.84rem;color:#8a776b;margin-top:14px">¿Prefieres chatear? <button class="lk" data-chat style="opacity:1;color:var(--naranja-osc)">Abre el chat de pedidos</button></p>
+      </div>
+    </div></section>
+  </div>
+
+  <!-- ---------- CUENTA ---------- -->
+  <div data-page="cuenta" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Mi cuenta</span><h1 id="ctaTit">Ingresa a tu cuenta</h1><p id="ctaSub">Con tu número de WhatsApp. Sin contraseñas.</p></div></section>
+    <section class="sec" style="padding-top:44px"><div class="wrap" id="cuentaBox"></div></section>
+  </div>
+
+  <!-- ---------- TRABAJO ---------- -->
+  <div data-page="trabajo" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Trabaja con nosotros</span><h1>Ven a hornear con nosotros</h1><p>Buscamos gente puntual, con buena mano y ganas de aprender el oficio.</p></div></section>
+    <section class="sec" style="padding-top:50px"><div class="wrap dosc">
+      <div>
+        <h2 style="font-size:1.7rem">Vacantes abiertas</h2>
+        <div class="vacs" id="vacs"></div>
+      </div>
+      <div>
+        <h2 style="font-size:1.7rem">Postúlate</h2>
+        <form class="frm" id="trabForm">
+          <label class="campo" for="tbNom">Nombre y apellido<input id="tbNom" type="text" required></label>
+          <label class="campo" for="tbTel">Celular<input id="tbTel" type="tel" required></label>
+          <label class="campo" for="tbVac">Vacante<select id="tbVac"></select></label>
+          <label class="campo" for="tbExp">Cuéntanos tu experiencia<textarea id="tbExp" rows="4"></textarea></label>
+          <button class="bt" type="submit">Enviar postulación</button>
+          <div class="okmsg" id="tbOk" hidden></div>
+        </form>
+      </div>
+    </div></section>
+  </div>
+
+  <!-- ---------- LEGAL ---------- -->
+  <div data-page="legal" hidden>
+    <section class="pg-head"><div class="wrap"><span class="mini-k">Legal</span><h1>Términos y privacidad</h1><p>Texto de ejemplo para la demostración. La versión final la redacta el área legal de la empresa.</p></div></section>
+    <section class="sec" style="padding-top:44px"><div class="wrap prosa">
+      <h2 id="terminos">Términos de compra</h2>
+      <h3>Pedidos</h3><p>Un pedido queda confirmado cuando recibes el número de pedido por pantalla y por WhatsApp. Los precios publicados incluyen impuestos.</p>
+      <h3>Entregas</h3><p>Los tiempos de entrega son estimados y dependen del sector y de la hora. Si un envío se retrasa más de diez minutos sobre lo ofrecido, te avisamos con la nueva hora de llegada.</p>
+      <h3>Cambios y devoluciones</h3><p>Si un producto llega en mal estado o el pedido está incompleto, lo reponemos o devolvemos su valor. Repórtalo el mismo día por el chat con tu número de pedido.</p>
+      <h3>Pagos</h3><p>Aceptamos tarjeta mediante enlace de pago, transferencia, DeUna y efectivo. No almacenamos los datos de tu tarjeta.</p>
+      <h2 id="privacidad" style="margin-top:48px">Política de privacidad</h2>
+      <h3>Qué datos guardamos</h3><p>Tu nombre, número de celular, direcciones de entrega e historial de pedidos. Los usamos para preparar y entregar tus pedidos y para darte seguimiento.</p>
+      <h3>Asistente virtual</h3><p>Las conversaciones del chat de pedidos las atiende un asistente con inteligencia artificial. Puedes pedir en cualquier momento que te atienda una persona.</p>
+      <h3>Tus derechos</h3><p>Puedes solicitar la consulta, corrección o eliminación de tus datos escribiendo desde la sección de <a href="#ayuda">contacto</a>, conforme a la Ley Orgánica de Protección de Datos Personales del Ecuador.</p>
+    </div></section>
+  </div>
+
+  <section class="wrap"><div class="news">
+    <img src="img/store.jpg" alt="">
+    <h2>Únete al Club Ambato y recibe descuentos</h2>
+    <p>Un pan gratis por cada diez, y te enteras primero de cada temporada.</p>
+    <form id="clubForm"><input id="clubMail" type="email" placeholder="Escribe tu correo" aria-label="Tu correo" required><button class="bt" type="submit">Unirme</button></form>
+  </div></section>
+  </main>
+
+  <footer class="ft"><div class="wrap">
+    <div class="ft-cols">
+      <div><a class="marca" href="#inicio"><svg><use href="#logo"/></svg><span>panificadora<b>AMBATO</b></span></a>
+        <ul style="margin-top:22px"><li><button class="lk" data-chat>WhatsApp de pedidos</button></li><li>Lunes a domingo, 06:30 – 20:30</li><li>Av. América N34-108, Quito</li></ul></div>
+      <div><h4>Comprar</h4><ul><li><a href="#menu">Menú</a></li><li><a href="#temporada">Temporada</a></li><li><a href="#empresas">Empresas</a></li><li><a href="#entregas">Entregas y rastreo</a></li></ul></div>
+      <div><h4>Nosotros</h4><ul><li><a href="#nosotros">Historia</a></li><li><a href="#locales">Locales</a></li><li><a href="#trabajo">Trabaja con nosotros</a></li><li><a href="#cuenta">Mi cuenta</a></li></ul></div>
+      <div><h4>Ayuda</h4><ul><li><a href="#ayuda">Preguntas frecuentes</a></li><li><a href="#contacto">Contacto</a></li><li><a href="#terminos">Términos de compra</a></li><li><a href="#privacidad">Privacidad</a></li></ul></div>
+    </div>
+    <div class="ft-legal"><span>© 2026 Panificadora Ambato · Sitio de demostración: precios, horarios y disponibilidad son de ejemplo.</span><button class="arriba" id="arriba" aria-label="Volver arriba">⌃</button></div>
+  </div></footer>
+
+  <div class="wa-fab" id="waFab">
+    <div class="burb" id="waBurb"><b>Espiga</b> · ¿Te ayudo con tu pedido?</div>
+    <button class="lanz" id="waLanz" aria-label="Abrir chat de pedidos"><svg class="ic"><use href="#i-chat"/></svg><i>1</i></button>
+  </div>
+  <div class="chat" id="chat" hidden aria-label="Chat de pedidos">
+    <div class="chat-top">
+      <svg class="av"><use href="#logo"/></svg>
+      <div><b>Panificadora Ambato</b><small>Espiga, asistente virtual · en línea</small></div>
+      <button class="icbtn" id="chatCerrar" aria-label="Cerrar chat"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="msgs" id="msgs" aria-live="polite"></div>
+    <div class="chips" id="chips"></div>
+    <form id="chatForm" autocomplete="off"><input id="chatInput" type="text" placeholder="Escribe un mensaje" aria-label="Escribe tu mensaje"><button type="submit" aria-label="Enviar"><svg class="ic"><use href="#i-send"/></svg></button></form>
+  </div>
+</div>
+
