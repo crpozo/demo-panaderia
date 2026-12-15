@@ -394,3 +394,35 @@ button.h-nodo:hover span{box-shadow:0 0 0 5px rgba(17,102,58,.16)!important}
 @media (min-width:901px) and (max-width:1180px){.ag-b{grid-template-columns:minmax(0,1fr) 250px}}
 @media (max-width:900px){.ag-b{grid-template-columns:1fr}.h-tabs{margin:-4px -16px 0;padding:0 12px}.h-tabs button{padding:9px 12px 10px;font-size:.92rem}.ag-lado{padding:4px}.ag-log{overflow:visible}}
 @media (max-width:900px){.ag-b .pc{height:auto}.ag-b .pc-body{flex:none!important}}
+
+/* ===== Escala tipográfica única para la vista de proceso =====
+   título 1.4 · destacado 1.5 · cuerpo .95 · secundario .82 · etiqueta .68 */
+.h-tabs button{font-size:.92rem;padding:8px 16px 9px}
+.h-tit{font-size:1.4rem!important;line-height:1.2}
+.h-sub{font-size:.95rem!important;margin-top:4px}
+.h-nodo span{width:44px;height:44px}
+.h-nodo .ic{width:20px;height:20px}
+.h-lin{margin-top:22px}
+.h-nodo b{font-size:.92rem}
+.h-nodo small{font-size:.76rem}
+.tk-l,.h-tu{font-size:.68rem}
+.h-tk h3{font-size:1.2rem!important}
+.h-tk ul{font-size:.95rem;gap:6px}
+.tk-t{font-size:.95rem}
+.tk-t b{font-size:1.5rem}
+.h-esc .h-q{font-size:1.5rem!important;line-height:1.2}
+.h-esc p{font-size:.95rem}
+.h-btn{padding:12px 24px;font-size:.95rem;margin-top:6px}
+.mini-fac b{font-size:.95rem}
+.h-esc.fin .btn{font-size:.92rem}
+.h-okg{width:48px;height:48px}
+.ag-h b{font-size:1.1rem}
+.ag-log li,.ag-log li small{font-size:.88rem}
+.ag-log li.on b{font-size:.95rem}
+.ag-fin b{font-size:1.05rem}
+.ag-fin p{font-size:.86rem!important}
+.h-sig{font-size:.95rem;padding:11px 18px}
+.h-esc.simple .h-n{width:60px;height:60px}
+@media (min-width:901px) and (max-height:760px){.h-tit{font-size:1.25rem!important}.h-esc .h-q{font-size:1.35rem!important}}
+@media (max-width:900px){.h-nodo span{width:42px;height:42px}.h-lin{margin-top:21px}.h-nodo b{font-size:.78rem}.h-nodo small{font-size:.66rem}.h-tabs button{padding:8px 11px 9px;font-size:.88rem}}
+.od .pc-ok{bottom:auto;top:39px;right:14px;padding:4px 12px;font-size:12px;box-shadow:none}
