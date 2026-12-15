@@ -7,7 +7,7 @@
    agente termina en pausa, con un botón «Siguiente».
    ===================================================================== */
 const H={caso:'venta',paso:0,est:'espera',o:null,f:null,tm:[],navAbierto:false,run:0,logs:{},pausa:false,s:1};
-const hEsp=(ms,id)=>new Promise(res=>{const f=()=>{if(H.run!==id)return;if(H.pausa){H.tm.push(setTimeout(f,160));return;}res();};H.tm.push(setTimeout(f,ms));});
+const hEsp=(ms,id)=>new Promise(res=>{const f=()=>{if(H.run!==id)return;if(H.pausa){H.tm.push(setTimeout(f,160));return;}res();};H.tm.push(setTimeout(f,ms*.7));});
 const FHOY=new Date().toLocaleDateString('es-EC',{day:'2-digit',month:'2-digit',year:'numeric'});
 
 /* ---------- pantallas del ERP (aspecto de Odoo, simuladas) ---------- */
@@ -44,12 +44,13 @@ const mini=a=>`<div class="mini-fac">${a.map(x=>`<div><span>${x[0]}</span><b>${x
 
 const H_VENTA={
   nom:'Una venta',titulo:'Sigue una venta de principio a fin',
-  sub:'María compra pan en el local Gaspar. Tú decides; el trabajo en el ERP lo hacen agentes de IA, en las mismas pantallas que hoy usa una persona.',
+  sub:'María compra pan en el local Gaspar. Tú solo confirmas el cobro; la factura, el inventario y la contabilidad los hacen agentes de IA en el ERP.',
   ticket:()=>`<span class="tk-l">Local Gaspar · Caja 1</span><h3>María Salazar</h3>`+tkL([['6 × Rosa de agua','$2,70'],['2 × Empanada de queso','$1,32']])+`<div class="tk-t"><span>Total</span><b>$4,02</b></div><span class="tk-l">Paga con tarjeta</span>`,
   pasos:[
-   {ic:'card',nom:'Pago',corto:'Cobrado $4,02',espera:{t:'María paga $4,02 con tarjeta',p:'Es lo único que hace la cajera: cobrar.',btn:'Cobrar $4,02'},haciendo:'Cobrando…',
+   {ic:'card',nom:'Pago',corto:'Cobrado $4,02',espera:{t:'María acaba de pagar $4,02 con tarjeta',p:'El datáfono ya aprobó el pago. Confirma el cobro y la factura sale sola: los agentes se encargan del resto.',btn:'Confirmar el cobro',
+     vis:()=>`<div class="dat" aria-label="Datáfono: pago aprobado"><div class="dat-p"><span class="dat-ok">${ic('check')}</span><b>Pago aprobado</b><strong>$4,02</strong><span>Tarjeta •••• 4821</span><span>Hoy, ${hhmm()} · Caja 1</span></div><div class="dat-t"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>`},haciendo:'Registrando el cobro…',
     hecho:()=>'Cobrado: $4,02 con tarjeta.',det:()=>'Pago aprobado por el banco. El dinero queda como «tarjetas por cobrar» hasta que el banco lo deposita.'},
-   {ic:'list',nom:'Factura',corto:'Autorizada por el SRI',espera:{t:'¿Emitimos la factura a nombre de María?',p:'El agente ya tiene sus datos. Confirma y míralo trabajar en el ERP.',btn:'Sí, emitir la factura',extra:()=>mini([['Cliente','María Salazar'],['Cédula','171•••••42'],['Total','$4,02']])},
+   {ic:'list',nom:'Factura',corto:'Autorizada por el SRI',
     agente:{nom:'Agente de facturación',sis:'Odoo',url:'arenas.odoo.com/odoo/facturacion/nueva',
      pc:()=>OD({app:'Facturación',menu:['Clientes','Proveedores','Informes'],crumb:['Facturas de cliente','Nueva'],btns:[['fBtn','Confirmar',1],['','Descartar']],est:['Borrador','Publicado'],
       body:`<h4>Factura de cliente</h4>`+odC([['Cliente','fCli'],['Fecha','',FHOY],['Cédula / RUC','fCed'],['Diario','','Ventas · Gaspar']])+odT(['Producto','Cantidad','Precio','Importe'],'fRows')+`<div class="od-tot">Total <b id="fTot">$ 0,00</b></div>`}),
@@ -75,7 +76,7 @@ const H_VENTA={
       await T.log('Pulsa «Publicar»','El asiento queda en los libros.');await T.clic('#eBtn');await T.estado(1);await T.ok('Asiento publicado');}},
     hecho:()=>'La venta ya está en la contabilidad.',det:()=>'Registró también el costo de lo vendido ($1,53) contra el inventario.'}
   ],
-  fin:'María ya se fue con su pan. Tú diste dos clics de decisión; tres agentes hicieron el trabajo en el ERP.',
+  fin:'María ya se fue con su pan. Tú solo confirmaste el cobro; tres agentes hicieron el trabajo en el ERP.',
   ir:[['facturacion','Ver la factura en Facturación'],['pedidos','Verla en Pedidos']],
   inicio(){H.o={id:nPedido++,cliente:'María Salazar',items:{pinllo:6,empanada:2},txt:'6 × Rosa de agua, 2 × Empanada de queso',total:4.02,canal:'Local',modo:'En local',dest:'Local Gaspar',pago:'Tarjeta',estado:3,hora:hhmm(),loc:1,t:AU.reloj++};},
   antes(i){if(i===1){auRegistra(H.o);H.f=facturas[0];H.f.cli='María Salazar';H.f.idf='171•••••42';}}
@@ -218,7 +219,7 @@ function hPinta(){
         <div class="ag-pie" id="agPie"><button class="btn chico sec" data-hpausa>Pausar</button><span class="ag-sim">Pantalla simulada de ${p.agente.sis}</span></div></div></div></div>`;}
   else if(H.est==='haciendo')esc=`<div class="h-esc simple"><span class="h-n gira">${ic(p.ic)}</span><b class="h-q">${p.haciendo||'Preparando…'}</b></div>`;
   else if(!p.espera)esc=`<div class="h-esc tuyo"><span class="h-tu">Sigue un agente</span><b class="h-q">${p.agente.nom}</b><p>Ahora trabaja en ${p.agente.sis}. Míralo paso a paso.</p><button class="btn h-btn" data-hok>Continuar</button></div>`;
-  else esc=`<div class="h-esc tuyo"><span class="h-tu">Tu turno</span><b class="h-q">${p.espera.t}</b><p>${p.espera.p}</p>${p.espera.extra?p.espera.extra():''}<button class="btn h-btn" data-hok>${p.espera.btn}</button></div>`;
+  else esc=`<div class="h-esc tuyo"><div class="h-tx"><span class="h-tu">Tu turno</span><b class="h-q">${p.espera.t}</b><p>${p.espera.p}</p>${p.espera.extra?p.espera.extra():''}<button class="btn h-btn" data-hok>${p.espera.btn}</button></div>${p.espera.vis?p.espera.vis():''}</div>`;
   box.innerHTML=`<div class="h-via" id="hVia">${hViaHTML()}</div><div class="h-g${ag?' solo':''}">${ag?'':`<div class="h-tk">${C.ticket()}</div>`}${esc}</div>`;
   if(ag)pcEscala();
 }
