@@ -1921,6 +1921,134 @@ button.h-nodo:hover span{box-shadow:0 0 0 5px rgba(17,102,58,.16)!important}
 .dat-t i{height:13px;background:#4A3D36;border-radius:4px!important}
 @media (min-width:901px) and (max-height:760px){.dat{width:180px;padding:11px 11px 13px;gap:9px}.dat-p{padding:11px 8px}.dat-p strong{font-size:1.6rem}.dat-t i{height:10px}}
 @media (max-width:900px){.h-esc.tuyo{flex-direction:column-reverse;align-items:stretch;gap:18px}.dat{margin:0 auto;width:190px}.dat-t{display:none}}
+
+/* ===== Teléfono de caja con la transferencia recibida (simulado) ===== */
+.tel{flex:none;width:218px;background:#1E1A22;padding:8px 8px 6px;border-radius:26px!important;margin-right:40px;display:grid;gap:5px}
+.tel-b{display:flex;justify-content:space-between;align-items:center;padding:2px 12px 0;font-family:var(--mono);font-size:.62rem;color:#CFC6D8}
+.tel-b i{width:34px;height:5px;border-radius:999px!important;background:#3A3342}
+.tel-c{background:#fff;border-radius:18px!important;padding:12px 14px 14px;display:grid;justify-items:center;gap:3px;text-align:center}
+.tel-app{justify-self:stretch;background:#4B2A8C;color:#fff;font-size:.72rem;font-weight:600;padding:5px 8px;margin:-4px -6px 8px;border-radius:10px!important}
+.tel-c b{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:#11663A}
+.tel-c strong{font-family:var(--display);font-size:1.8rem;font-weight:600;color:var(--negro);line-height:1.15}
+.tel-c dl{justify-self:stretch;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:8px 0 0;padding-top:8px;border-top:1px dashed #D9CEC5;font-size:.74rem;text-align:left}
+.tel-c dt{color:var(--gris-t)}
+.tel-c dd{margin:0;text-align:right;font-weight:600;color:var(--negro)}
+.tel-n{font-family:var(--mono);font-size:.56rem;text-transform:uppercase;letter-spacing:.06em;color:#8E8498;text-align:center}
+@media (min-width:901px) and (max-height:760px){.tel{width:196px}.tel-c{padding:10px 12px 12px}.tel-c strong{font-size:1.5rem}.tel-c .dat-ok{width:32px;height:32px}.tel-c dl{margin-top:5px;padding-top:6px}}
+@media (max-width:900px){.tel{margin:0 auto;width:210px}}
+
+/* ===== Documentos y foto junto a «Tu turno» ===== */
+.docu{flex:none;width:330px;background:#fff;border:1px solid #D9CEC5;padding:14px 16px 12px;display:grid;gap:9px;font-size:.7rem;color:#3A302B;border-radius:6px!important;margin-right:20px;transform:rotate(-1.2deg)}
+.docu *{border-radius:0!important}
+.docu-h{display:flex;justify-content:space-between;gap:12px;border-bottom:2px solid #3A302B;padding-bottom:8px}
+.docu-h>div{display:grid;gap:2px;min-width:0}
+.docu-h b{font-size:.84rem;line-height:1.15}
+.docu-h span{font-size:.62rem;color:var(--gris-t)}
+.docu-n{text-align:right;flex:none}
+.docu-n b{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em}
+.docu dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0}
+.docu dt{color:var(--gris-t)}
+.docu dd{margin:0;text-align:right;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.docu table{width:100%;min-width:0!important;border-collapse:collapse;font-size:.66rem}
+.docu th{font-family:var(--texto);text-transform:none;letter-spacing:0;font-size:.6rem;text-align:left;background:#F1E6DD;padding:3px 4px;font-weight:600;color:#3A302B}
+.docu td{padding:4px;border-bottom:1px solid #EFE7E0}
+.docu th:nth-last-child(-n+3),.docu td:nth-last-child(-n+3){text-align:right;white-space:nowrap}
+.docu-t{display:grid;gap:2px;justify-items:end}
+.docu-t span{display:flex;gap:14px}
+.docu-t b{min-width:76px;text-align:right}
+.docu-t .t{font-size:.84rem;font-weight:700;border-top:1px solid #3A302B;padding-top:3px;margin-top:2px}
+.docu-p{font-family:var(--mono);font-size:.54rem;text-transform:uppercase;letter-spacing:.06em;color:var(--gris-2)}
+.foto{flex:none;width:250px;margin:0 28px 0 0;display:grid;border:1px solid var(--raya);overflow:hidden;border-radius:14px!important;background:#fff}
+.foto img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:0!important}
+.foto figcaption{padding:10px 12px;display:grid;gap:2px}
+.foto b{font-size:.92rem}
+.foto span{font-family:var(--mono);font-size:.58rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gris-t)}
+.h-esc.tuyo{gap:32px}
+@media (min-width:901px) and (max-height:760px){.docu{width:300px;gap:6px;padding:11px 13px 9px}.foto{width:205px}.foto figcaption{padding:7px 10px}}
+@media (min-width:901px) and (max-width:1180px){.docu{width:270px;margin-right:0}.foto,.tel{margin-right:0}}
+@media (max-width:900px){.docu{width:100%;margin:0;transform:none}.foto{width:100%;margin:0}.foto img{aspect-ratio:16/10}}
+
+/* ===== Odoo más fiel: buscador, paginador, pestañas, impuestos, historial ===== */
+.od{font-size:12px}
+.od-nav{gap:14px;font-size:12px}
+.od-sys{display:flex;gap:9px;margin-left:auto}
+.od-sys u{text-decoration:none;position:relative;width:15px;height:15px;border:1.5px solid rgba(255,255,255,.75);border-radius:999px!important;font-size:0}
+.od-sys u::after{content:"";position:absolute;right:-5px;top:-5px;width:9px;height:9px;background:#E3211B;border-radius:999px!important}
+.od-sys+em{margin-left:0}
+.od-cp.fila{display:flex;align-items:center;gap:14px;padding:6px 12px}
+.od-crumb{gap:8px;flex:none}
+.od-crumb>div{display:grid;line-height:1.2}
+.od-crumb>div span{font-size:11px;color:#017E84}
+.od-crumb b{font-size:13.5px}
+.od-crumb b i{font-size:10px;color:#6B7280;margin-left:3px}
+.od-btn.nuevo{background:var(--od);border-color:var(--od);color:#fff}
+.od.sri .od-crumb>div span{color:var(--od)}
+.od-bus{flex:1;max-width:360px;margin:0 auto;border:1px solid #D8DADD;padding:3px 6px;display:flex;align-items:center;gap:6px;font-size:11px;color:#9CA3AF;position:relative;border-radius:4px!important;background:#fff;flex-wrap:wrap}
+.od-fac{background:var(--od);color:#fff;padding:1px 6px;font-size:10.5px;border-radius:3px!important}
+.od.sri .od-fac{background:#0B4A8F}
+.od-bus>div{flex-basis:100%;display:flex;gap:14px;font-size:10.5px;color:#4B5563;border-top:1px solid #EEF0F2;padding-top:2px}
+.od-pag{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:11.5px;color:#4B5563;flex:none}
+.od-fl{border:1px solid #D8DADD;padding:1px 6px;letter-spacing:4px;border-radius:4px!important}
+.od-vs{display:flex;gap:2px}
+.od-vs i{width:16px;height:14px;border:1px solid #D8DADD;border-radius:2px!important}
+.od-vs i.on{background:#E6F2F3;border-color:#017E84}
+.od-acc{background:#fff;border-bottom:1px solid #D8DADD;padding:5px 12px}
+.od-cp{border-bottom:1px solid #E5E7EB}
+.od-cont{display:flex;gap:10px;padding:10px 12px;align-items:flex-start}
+.od.lst .od-cont{padding:0}
+.od.lst .od-sheet{border:0;padding:0;border-radius:0!important}
+.od-sheet{flex:1;min-width:0;padding:10px 16px 12px;gap:7px;position:relative}
+.od-sheet h4{font-size:18px}
+.od-sheet h4 small{font-size:11.5px}
+.od-stats{position:absolute;right:0;top:0;display:flex}
+.od-stats span{border-left:1px solid #D8DADD;border-bottom:1px solid #D8DADD;padding:4px 12px;font-size:10.5px;color:#4B5563;display:grid;line-height:1.2}
+.od-stats b{color:#017E84;font-size:12.5px}
+.od-campos{gap:3px 24px}
+.od-campos label{grid-template-columns:118px 1fr;font-size:11.5px}
+.od .pc-in{min-height:21px;padding:2px;font-size:12px}
+.od-tabs{display:flex;border-bottom:1px solid #D8DADD;margin-top:3px}
+.od-tabs span{padding:5px 12px;font-size:11.5px;color:#4B5563;border:1px solid transparent;border-bottom:0;margin-bottom:-1px}
+.od-tabs span.on{border-color:#D8DADD;background:#fff;color:#111827;font-weight:600;border-radius:4px 4px 0 0!important}
+.od .pc-t{font-size:11.5px}
+.od .pc-t th{font-size:11px;padding:4px 7px;white-space:nowrap}
+.od .pc-t td{padding:4px 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
+.od .pc-t .ck{width:22px;padding-right:0}
+.od .pc-t .ck i{display:block;width:11px;height:11px;border:1px solid #9CA3AF;border-radius:2px!important}
+.od-grp td{background:#F9FAFB;font-weight:600;color:#111827}
+.od-tag{background:#E5E7EB;color:#374151;padding:1px 7px;font-size:10px;border-radius:999px!important}
+.od-pie{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.od-add{font-size:11px;color:#017E84}
+dl.od-tot{display:grid;grid-template-columns:auto auto;gap:1px 18px;margin:0;text-align:right;font-size:11.5px}
+dl.od-tot dd{margin:0}
+dl.od-tot .t{font-weight:700;font-size:14px;color:#111827;border-top:1px solid #D8DADD;padding-top:2px}
+.od-chat{flex:none;width:214px;display:grid;gap:7px;align-content:start;font-size:11px}
+.od-chb{display:flex;gap:4px;flex-wrap:wrap}
+.od-chb .od-btn{padding:3px 7px;font-size:10.5px}
+.od-hoy{text-align:center;font-size:10px;color:#6B7280;border-bottom:1px solid #D8DADD;line-height:0;margin:6px 0 8px}
+.od-hoy::first-line{background:#F9FAFB}
+.od-nota{display:grid;grid-template-columns:22px 1fr;gap:7px;margin-bottom:7px}
+.od-nota.nuevo{animation:entra .35s ease-out}
+.od-nota b{color:#111827}
+.od-nota small{color:#9CA3AF;font-size:10px}
+.od-nota p{font-size:11px!important;color:#4B5563!important;line-height:1.35;max-width:none}
+.od-av.ia{background:#017E84;font-size:9px}
+.od-msg{font-size:12px;min-height:54px}
+.od .pc-ok{top:40px;right:12px}
+.pc-esc.mov .od-chat,.pc-esc.mov .od-bus,.pc-esc.mov .od-sys{display:none}
+.pc-esc.mov .od-campos label{grid-template-columns:96px 1fr}
+.od-crumb>div span{white-space:nowrap}
+.od-crumb>div{white-space:nowrap}
+.od-chat{width:196px}
+.od .pc-t td{max-width:150px}
+.tel{width:236px}
+.tel-c dl{font-size:.7rem}
+.tel-c dd{white-space:nowrap}
+@media (min-width:901px){.ag-b{grid-template-columns:minmax(0,1fr) 280px;gap:14px}}
+@media (min-width:901px) and (max-height:760px){.tel{width:214px}}
+@media (min-width:901px) and (max-width:1180px){.tel{width:200px}.tel-c dl{font-size:.64rem}.docu{width:236px;font-size:.62rem;transform:none}.ag-b{grid-template-columns:minmax(0,1fr) 240px}}
+.od-crumb>div{display:block}
+.od-crumb>div b{display:block}
+@media (max-width:900px){.ag-b{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
@@ -4059,17 +4187,23 @@ const H={caso:'venta',paso:0,est:'espera',o:null,f:null,tm:[],navAbierto:false,r
 const hEsp=(ms,id)=>new Promise(res=>{const f=()=>{if(H.run!==id)return;if(H.pausa){H.tm.push(setTimeout(f,160));return;}res();};H.tm.push(setTimeout(f,ms*.7));});
 const FHOY=new Date().toLocaleDateString('es-EC',{day:'2-digit',month:'2-digit',year:'numeric'});
 
-/* ---------- pantallas del ERP (aspecto de Odoo, simuladas) ---------- */
-const OD=o=>`<div class="od ${o.tema||''}"><div class="od-nav"><span class="od-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>${o.app}</b>${o.menu.map(m=>`<span>${m}</span>`).join('')}<em>Panadería Arenas</em><span class="od-av">A</span></div>
- <div class="od-cp"><div class="od-crumb">${o.crumb.map((c,i,a)=>i<a.length-1?`<span>${c}</span>`:`<b>${c}</b>`).join('<i>/</i>')}</div>
-  <div class="od-acc"><div>${(o.btns||[]).map(b=>`<span class="od-btn ${b[2]?'pri':''}"${b[0]?` id="${b[0]}"`:''}>${b[1]}</span>`).join('')}</div>${o.est?`<div class="od-est" id="odEst">${o.est.map((e,i)=>`<span class="${i===0?'on':''}">${e}</span>`).join('')}</div>`:''}</div></div>
- <div class="od-cont"><div class="od-sheet">${o.body}</div></div><div class="pc-ok" id="pcOk" hidden></div></div>`;
+/* ---------- pantallas del ERP (recreación densa del aspecto de Odoo, simuladas) ---------- */
+const OD=o=>{const lista=o.tipo==='lista',plano=o.tema==='sri';
+ const nav=`<div class="od-nav"><span class="od-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>${o.app}</b>${o.menu.map(m=>`<span>${m}</span>`).join('')}${plano?'<em>RUC 179•••••••001</em>':`<em class="od-sys"><u>3</u><u>5</u></em><em>Panadería Arenas S.A.</em><span class="od-av">A</span>`}</div>`;
+ const crumb=`<div class="od-crumb">${plano?'':'<span class="od-btn nuevo">Nuevo</span>'}<div>${o.crumb.slice(0,-1).map(c=>`<span>${c}</span>`).join(' / ')}<b>${o.crumb[o.crumb.length-1]} <i>⚙</i></b></div></div>`;
+ const cp=lista?`<div class="od-cp fila">${crumb}<div class="od-bus"><span class="od-fac">${o.faceta||'Todos'} ×</span><span>Buscar…</span><div><span>▾ Filtros</span><span>≡ Agrupar por</span><span>★ Favoritos</span></div></div><div class="od-pag"><span>1-${o.n||4} / ${o.n||4}</span><span class="od-fl">‹ ›</span><span class="od-vs"><i class="on"></i><i></i><i></i></span></div></div>${o.btns?`<div class="od-acc"><div>${o.btns.map(b=>`<span class="od-btn ${b[2]?'pri':''}"${b[0]?` id="${b[0]}"`:''}>${b[1]}</span>`).join('')}</div></div>`:''}`
+  :`<div class="od-cp fila">${crumb}<div class="od-pag"><span>1 / 1</span><span class="od-fl">‹ ›</span></div></div><div class="od-acc"><div>${(o.btns||[]).map(b=>`<span class="od-btn ${b[2]?'pri':''}"${b[0]?` id="${b[0]}"`:''}>${b[1]}</span>`).join('')}</div>${o.est?`<div class="od-est" id="odEst">${o.est.map((e,i)=>`<span class="${i===0?'on':''}">${e}</span>`).join('')}</div>`:''}</div>`;
+ const chat=lista||plano||o.sinChat?'':`<aside class="od-chat"><div class="od-chb"><span class="od-btn pri">Enviar mensaje</span><span class="od-btn">Registrar nota</span><span class="od-btn">Actividades</span></div><div class="od-hoy">Hoy</div><div id="odLog"><div class="od-nota"><span class="od-av ia">IA</span><div><b>Agente de IA</b> <small>ahora</small><p>Creando un nuevo registro…</p></div></div></div>${(o.notas||[]).map(n=>`<div class="od-nota"><span class="od-av">${n[0][0]}</span><div><b>${n[0]}</b> <small>${n[1]}</small><p>${n[2]}</p></div></div>`).join('')}</aside>`;
+ return `<div class="od ${o.tema||''}${lista?' lst':''}">${nav}${cp}<div class="od-cont"><div class="od-sheet">${o.stats?`<div class="od-stats">${o.stats.map(x=>`<span><b>${x[0]}</b>${x[1]}</span>`).join('')}</div>`:''}${o.body}</div>${chat}</div><div class="pc-ok" id="pcOk" hidden></div></div>`;};
 const odC=cs=>`<div class="od-campos">${cs.map(c=>`<label><span>${c[0]}</span><span class="pc-in"${c[1]?` id="${c[1]}"`:''}>${c[2]||''}</span></label>`).join('')}</div>`;
-const odT=(cols,id,filas)=>`<table class="pc-t"><thead><tr>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody id="${id}">${filas||''}</tbody></table>`;
-const odInv=(lugar,filas,chips)=>OD({app:'Inventario',menu:['Operaciones','Productos','Informes'],crumb:['Existencias',lugar],btns:[['iBtn','Aplicar',1],['','Historial']],
-  body:`<h4>Existencias <small>${lugar}</small></h4>`+odT(['Producto','Ubicación','A mano'],'iRows',filas.map((f,i)=>`<tr id="iF${i}"><td>${f[0]}</td><td>${f[2]}</td><td><span class="pc-in pc-num" id="iR${i}">${f[1]}</span></td></tr>`).join(''))+(chips?'<div class="pc-chips" id="bDet"></div>':'')});
-const odAsiento=()=>OD({app:'Contabilidad',menu:['Clientes','Proveedores','Contabilidad','Informes'],crumb:['Asientos contables','Nuevo'],btns:[['eBtn','Publicar',1],['','Descartar']],est:['Borrador','Publicado'],
-  body:`<h4>Asiento contable</h4>`+odC([['Referencia','eDes'],['Fecha','',FHOY]])+odT(['Cuenta','Debe','Haber'],'eRows')});
+const odTabs=t=>`<div class="od-tabs">${t.map((x,i)=>`<span class="${i?'':'on'}">${x}</span>`).join('')}</div>`;
+const odT=(cols,id,filas,chk)=>`<table class="pc-t"><thead><tr>${chk?'<th class="ck"><i></i></th>':''}${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody id="${id}">${filas||''}</tbody></table>`;
+const odLin=(p,c2,cant,udm,precio,imp)=>`<td>${p}</td><td>${c2}</td><td>${cant}</td><td>${udm}</td><td>${precio}</td><td><span class="od-tag">IVA 0%</span></td><td>${imp}</td>`;
+const odTot=(id,idS)=>`<div class="od-pie"><span class="od-add">Agregar línea · Agregar sección · Agregar nota</span><dl class="od-tot"><dt>Base imponible 0%</dt><dd id="${idS}">$ 0,00</dd><dt>IVA 15%</dt><dd>$ 0,00</dd><dt class="t">Total</dt><dd class="t" id="${id}">$ 0,00</dd></dl></div>`;
+const odInv=(lugar,filas,chips)=>OD({tipo:'lista',app:'Inventario',menu:['Información general','Operaciones','Productos','Informes','Configuración'],crumb:['Inventario','Existencias'],faceta:'Ubicación: '+lugar,n:filas.length,btns:[['iBtn','Aplicar todo',1],['','Historial'],['','Solicitar un conteo']],
+  body:odT(['Producto','Ubicación','Lote','A mano','Reservada','UdM','Último conteo'],'iRows',`<tr class="od-grp"><td colspan="8">▾ ${lugar} (${filas.length})</td></tr>`+filas.map((f,i)=>`<tr id="iF${i}"><td class="ck"><i></i></td><td>[${f[3]||'PT'}-${String(101+i*7)}] ${f[0]}</td><td>${f[2]}</td><td>${f[3]?'L-2612':''}</td><td><span class="pc-in pc-num" id="iR${i}">${f[1]}</span></td><td>0,00</td><td>${(f[0].match(/\((\w+)\)/)||[])[1]||'Unidades'}</td><td>${FHOY}</td></tr>`).join(''),1)+(chips?'<div class="pc-chips" id="bDet"></div>':'')});
+const odAsiento=()=>OD({app:'Contabilidad',menu:['Tablero','Clientes','Proveedores','Contabilidad','Informes','Configuración'],crumb:['Contabilidad','Asientos contables','Nuevo'],btns:[['eBtn','Publicar',1],['','Descartar'],['','Revertir asiento']],est:['Borrador','Publicado'],
+  body:`<h4>Asiento contable <small>MISC/2026/12/0031</small></h4>`+odC([['Referencia','eDes'],['Fecha contable','',FHOY],['Diario','','Operaciones varias'],['Compañía','','Panadería Arenas S.A.']])+odTabs(['Apuntes contables','Otra información'])+odT(['Cuenta','Contacto','Etiqueta','Debe','Haber'],'eRows')+`<div class="od-pie"><span class="od-add">Agregar línea</span></div>`});
 
 /* ---------- acciones del agente ---------- */
 function hLog(fin){const l=$('#agLog'),L=H.logs[H.paso]||[];if(l)l.innerHTML=L.map((x,i)=>{const on=!fin&&i===L.length-1;return `<li class="${on?'on':''}"><b>${x[0]}</b>${on&&x[1]?`<small>${x[1]}</small>`:''}</li>`;}).join('');}
@@ -4085,49 +4219,55 @@ function agHerr(id){
    marca:async(sel,txt)=>{const e=$(sel);if(e){e.textContent=txt;e.classList.add('si');}await hEsp(600,id);},
    estado:async i=>{$$('#odEst span').forEach((x,j)=>x.classList.toggle('on',j===i));await hEsp(500,id);},
    ok:async t=>{const e=$('#pcOk');if(e){e.hidden=false;e.textContent=t;}await hEsp(1300,id);},
+   nota:async t=>{const e=$('#odLog');if(e)e.insertAdjacentHTML('afterbegin',`<div class="od-nota nuevo"><span class="od-av ia">IA</span><div><b>Agente de IA</b> <small>ahora</small><p>${t}</p></div></div>`);await hEsp(500,id);},
    espera:ms=>hEsp(ms,id)
   };return T;
 }
+const docu=o=>`<div class="docu" aria-label="${o.tipo}"><div class="docu-h"><div><b>${o.emisor}</b><span>${o.sub}</span></div><div class="docu-n"><b>${o.tipo}</b><span>${o.num}</span></div></div>
+  <dl>${o.meta.map(m=>`<dt>${m[0]}</dt><dd>${m[1]}</dd>`).join('')}</dl>
+  <table><thead><tr>${o.cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${o.rows.map(x=>`<tr>${x.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>
+  <div class="docu-t">${o.tot.map((t,i,a)=>`<span class="${i===a.length-1?'t':''}">${t[0]}<b>${t[1]}</b></span>`).join('')}</div><span class="docu-p">${o.pie}</span></div>`;
 const tkL=a=>`<ul>${a.map(x=>`<li><span>${x[0]}</span><span>${x[1]}</span></li>`).join('')}</ul>`;
 const mini=a=>`<div class="mini-fac">${a.map(x=>`<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>`;
 
 const H_VENTA={
   nom:'Una venta',titulo:'Sigue una venta de principio a fin',
   sub:'María compra pan en el local Gaspar. Tú solo confirmas el cobro; la factura, el inventario y la contabilidad los hacen agentes de IA en el ERP.',
-  ticket:()=>`<span class="tk-l">Local Gaspar · Caja 1</span><h3>María Salazar</h3>`+tkL([['6 × Rosa de agua','$2,70'],['2 × Empanada de queso','$1,32']])+`<div class="tk-t"><span>Total</span><b>$4,02</b></div><span class="tk-l">Paga con tarjeta</span>`,
+  ticket:()=>`<span class="tk-l">Local Gaspar · Caja 1</span><h3>María Salazar</h3>`+tkL([['6 × Rosa de agua','$2,70'],['2 × Empanada de queso','$1,32']])+`<div class="tk-t"><span>Total</span><b>$4,02</b></div><span class="tk-l">Paga con Deuna</span>`,
   pasos:[
-   {ic:'card',nom:'Pago',corto:'Cobrado $4,02',espera:{t:'María acaba de pagar $4,02 con tarjeta',p:'El datáfono ya aprobó el pago. Confirma el cobro y la factura sale sola: los agentes se encargan del resto.',btn:'Confirmar el cobro',
-     vis:()=>`<div class="dat" aria-label="Datáfono: pago aprobado"><div class="dat-p"><span class="dat-ok">${ic('check')}</span><b>Pago aprobado</b><strong>$4,02</strong><span>Tarjeta •••• 4821</span><span>Hoy, ${hhmm()} · Caja 1</span></div><div class="dat-t"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>`},haciendo:'Registrando el cobro…',
-    hecho:()=>'Cobrado: $4,02 con tarjeta.',det:()=>'Pago aprobado por el banco. El dinero queda como «tarjetas por cobrar» hasta que el banco lo deposita.'},
+   {ic:'card',nom:'Pago',corto:'Cobrado $4,02',espera:{t:'María acaba de pagar $4,02 con Deuna',p:'La transferencia ya llegó a la cuenta de Banco Pichincha. Confirma el cobro y la factura sale sola: los agentes se encargan del resto.',btn:'Confirmar el cobro',
+     vis:()=>`<div class="tel" aria-label="Teléfono de caja: transferencia recibida por Deuna"><div class="tel-b"><span>${hhmm()}</span><i></i></div><div class="tel-c"><span class="tel-app">Deuna · Negocios</span><span class="dat-ok">${ic('check')}</span><b>Pago recibido</b><strong>$4,02</strong>
+       <dl><dt>De</dt><dd>María Salazar</dd><dt>Cuenta</dt><dd>Banco Pichincha</dd><dt>Comprobante</dt><dd>N.º 48213907</dd></dl></div><span class="tel-n">Pantalla simulada</span></div>`},haciendo:'Registrando el cobro…',
+    hecho:()=>'Cobrado: $4,02 por Deuna.',det:()=>'Transferencia de Deuna acreditada al instante en la cuenta de Banco Pichincha. Comprobante N.º 48213907.'},
    {ic:'list',nom:'Factura',corto:'Autorizada por el SRI',
     agente:{nom:'Agente de facturación',sis:'Odoo',url:'arenas.odoo.com/odoo/facturacion/nueva',
-     pc:()=>OD({app:'Facturación',menu:['Clientes','Proveedores','Informes'],crumb:['Facturas de cliente','Nueva'],btns:[['fBtn','Confirmar',1],['','Descartar']],est:['Borrador','Publicado'],
-      body:`<h4>Factura de cliente</h4>`+odC([['Cliente','fCli'],['Fecha','',FHOY],['Cédula / RUC','fCed'],['Diario','','Ventas · Gaspar']])+odT(['Producto','Cantidad','Precio','Importe'],'fRows')+`<div class="od-tot">Total <b id="fTot">$ 0,00</b></div>`}),
+     pc:()=>OD({app:'Facturación',menu:['Clientes','Proveedores','Informes','Configuración'],crumb:['Facturación','Facturas de cliente','Nueva'],btns:[['fBtn','Confirmar',1],['','Vista previa'],['','Descartar']],est:['Borrador','Publicado'],
+      body:`<h4>Factura de cliente <small id="fNum">Borrador</small></h4>`+odC([['Cliente','fCli'],['Fecha de factura','',FHOY],['Cédula / RUC','fCed'],['Vencimiento','','Pago inmediato'],['Dirección de entrega','','Local Gaspar'],['Diario','','Facturas de cliente · GAS'],['Forma de pago SRI','','20 · Otros con sistema financiero'],['Referencia','','POS/GAS/'+(H.o?H.o.id:'')]])+odTabs(['Líneas de factura','Apuntes contables','Otra información','SRI'])+odT(['Producto','Cuenta','Cantidad','UdM','Precio','Impuestos','Importe'],'fRows')+odTot('fTot','fSub')}),
      guion:async T=>{await T.log('Abre Facturación en Odoo','Entra con su propio usuario, como un empleado más. No hace falta cambiar de sistema.');
       await T.log('Escribe los datos de la clienta','Los toma de la venta que acabas de cobrar en caja.');await T.escribe('#fCli','María Salazar');await T.escribe('#fCed','1700000042');
-      await T.log('Copia los productos de la venta','Las mismas cantidades y precios del ticket: nadie los digita dos veces.');await T.ir('#fRows');await T.fila('#fRows','<td>Rosa de agua</td><td>6</td><td>$ 0,45</td><td>$ 2,70</td>');await T.fila('#fRows','<td>Empanada de queso</td><td>2</td><td>$ 0,66</td><td>$ 1,32</td>');await T.pon('#fTot','$ 4,02');
-      await T.log('Pulsa «Confirmar»','Odoo publica la factura y la envía al SRI para que la autorice.');await T.clic('#fBtn');await T.estado(1);
-      await T.log('Espera la respuesta del SRI','Si el SRI la rechazara, el agente se detiene y te avisa.');await T.ok('Factura '+(H.f?H.f.n:'')+' autorizada por el SRI');}},
+      await T.log('Copia los productos de la venta','Las mismas cantidades y precios del ticket: nadie los digita dos veces.');await T.ir('#fRows');await T.fila('#fRows',odLin('[PT-101] Rosa de agua','4.1.01 Ventas','6,00','Unidades','0,45','$ 2,70'));await T.fila('#fRows',odLin('[PT-115] Empanada de queso','4.1.01 Ventas','2,00','Unidades','0,66','$ 1,32'));await T.pon('#fSub','$ 4,02');await T.pon('#fTot','$ 4,02');
+      await T.log('Pulsa «Confirmar»','Odoo publica la factura y la envía al SRI para que la autorice.');await T.clic('#fBtn');await T.estado(1);await T.pon('#fNum',H.f?H.f.n:'Publicado');await T.nota('Factura validada. Enviada al SRI para autorización.');
+      await T.log('Espera la respuesta del SRI','Si el SRI la rechazara, el agente se detiene y te avisa.');await T.nota('Autorización del SRI recibida. RIDE enviado a la clienta.');await T.ok('Factura '+(H.f?H.f.n:'')+' autorizada por el SRI');}},
     hecho:()=>`Factura ${H.f?H.f.n:''} autorizada por el SRI.`,det:()=>'Se envió a María por WhatsApp y correo.'},
    {ic:'box',nom:'Inventario',corto:'120 → 114 · 40 → 38',
-    agente:{nom:'Agente de inventario',sis:'Odoo',url:'arenas.odoo.com/odoo/inventario/existencias',pc:()=>odInv('Local Gaspar',[['Rosa de agua','120','GAS/Vitrina'],['Pan reventado','86','GAS/Vitrina'],['Empanada de queso','40','GAS/Vitrina'],['Cacho','52','GAS/Vitrina']]),
+    agente:{nom:'Agente de inventario',sis:'Odoo',url:'arenas.odoo.com/odoo/inventario/existencias',pc:()=>odInv('GAS/Vitrina',[['Rosa de agua','120','GAS/Vitrina'],['Pan reventado','86','GAS/Vitrina'],['Empanada de queso','40','GAS/Vitrina'],['Cacho','52','GAS/Vitrina'],['Enrollado','64','GAS/Vitrina'],['Croissant','38','GAS/Vitrina'],['Pan de yuca','22','GAS/Vitrina']]),
      guion:async T=>{await T.log('Abre Inventario en Odoo','Va a las existencias del local donde se hizo la venta.');
       await T.log('Descuenta 6 rosas de agua','Había 120. Quedan 114.');await T.escribe('#iR0','114');
       await T.log('Descuenta 2 empanadas de queso','Había 40. Quedan 38.');await T.escribe('#iR2','38');
-      await T.log('Pulsa «Aplicar»','El stock queda al día en el momento, no al cierre.');await T.clic('#iBtn');await T.ok('Existencias actualizadas');}},
+      await T.log('Pulsa «Aplicar todo»','El stock queda al día en el momento, no al cierre.');await T.clic('#iBtn');await T.ok('Existencias actualizadas');}},
     hecho:()=>'Inventario del local actualizado.',cuerpo:()=>`<div class="inv2"><div><span>Rosa de agua</span><b>120 <i>→</i> 114</b></div><div><span>Empanada de queso</span><b>40 <i>→</i> 38</b></div></div>`,
     det:()=>'También descontó los insumos según la receta: 360 g de harina, 40 g de queso y 32 g de mantequilla.'},
    {ic:'home',nom:'Contabilidad',corto:'Venta registrada',
     agente:{nom:'Agente contable',sis:'Odoo',url:'arenas.odoo.com/odoo/contabilidad/asientos/nuevo',pc:odAsiento,
      guion:async T=>{await T.log('Abre Contabilidad en Odoo','Es el mismo ERP: el agente solo cambia de módulo.');
       await T.log('Crea el asiento de la venta','Lo enlaza con el número de pedido para poder rastrearlo.');await T.escribe('#eDes','Venta #'+(H.o?H.o.id:'')+' · Gaspar');
-      await T.log('Escribe el cobro y la venta','$4,02 a tarjetas por cobrar y $4,02 a ventas.');await T.ir('#eRows');await T.fila('#eRows','<td>Tarjetas por cobrar</td><td>$ 4,02</td><td></td>');await T.fila('#eRows','<td>Ventas</td><td></td><td>$ 4,02</td>');
-      await T.log('Pulsa «Publicar»','El asiento queda en los libros.');await T.clic('#eBtn');await T.estado(1);await T.ok('Asiento publicado');}},
+      await T.log('Escribe el cobro y la venta','$4,02 a bancos, porque la transferencia ya está en la cuenta, y $4,02 a ventas.');await T.ir('#eRows');await T.fila('#eRows','<td>1.1.02.01 Bancos · Pichincha</td><td></td><td>'+($('#eDes')?$('#eDes').textContent:'')+'</td><td>$ 4,02</td><td></td>');await T.fila('#eRows','<td>4.1.01 Ventas</td><td></td><td>'+($('#eDes')?$('#eDes').textContent:'')+'</td><td></td><td>$ 4,02</td>');
+      await T.log('Pulsa «Publicar»','El asiento queda en los libros.');await T.clic('#eBtn');await T.estado(1);await T.nota('Asiento publicado. Debe y haber cuadran.');await T.ok('Asiento publicado');}},
     hecho:()=>'La venta ya está en la contabilidad.',det:()=>'Registró también el costo de lo vendido ($1,53) contra el inventario.'}
   ],
   fin:'María ya se fue con su pan. Tú solo confirmaste el cobro; tres agentes hicieron el trabajo en el ERP.',
   ir:[['facturacion','Ver la factura en Facturación'],['pedidos','Verla en Pedidos']],
-  inicio(){H.o={id:nPedido++,cliente:'María Salazar',items:{pinllo:6,empanada:2},txt:'6 × Rosa de agua, 2 × Empanada de queso',total:4.02,canal:'Local',modo:'En local',dest:'Local Gaspar',pago:'Tarjeta',estado:3,hora:hhmm(),loc:1,t:AU.reloj++};},
+  inicio(){H.o={id:nPedido++,cliente:'María Salazar',items:{pinllo:6,empanada:2},txt:'6 × Rosa de agua, 2 × Empanada de queso',total:4.02,canal:'Local',modo:'En local',dest:'Local Gaspar',pago:'DeUna',estado:3,hora:hhmm(),loc:1,t:AU.reloj++};},
   antes(i){if(i===1){auRegistra(H.o);H.f=facturas[0];H.f.cli='María Salazar';H.f.idf='171•••••42';}}
 };
 const H_COMPRA={
@@ -4135,9 +4275,13 @@ const H_COMPRA={
   sub:'Llega la factura del proveedor de harina. Tú decides; los agentes la leen y la registran sin que nadie la digite.',
   ticket:()=>`<span class="tk-l">Factura del proveedor</span><h3>Molinos Sierra Alta</h3>`+tkL([['120 quintales de harina','$4.800,00']])+`<div class="tk-t"><span>Total</span><b>$4.800,00</b></div><span class="tk-l">Proveedor de ejemplo</span>`,
   pasos:[
-   {ic:'inbox',nom:'Llega',corto:'Factura leída',espera:{t:'Llega la factura del proveedor',p:'Antes alguien la digitaba línea por línea. Ahora la busca y la lee un agente.',btn:'Recibir la factura'},
+   {ic:'inbox',nom:'Llega',corto:'Factura leída',espera:{t:'Llega la factura del proveedor',p:'Antes alguien la digitaba línea por línea. Ahora la busca y la lee un agente.',btn:'Recibir la factura',
+     vis:()=>docu({tipo:'FACTURA',num:'N.º 001-010-000018734',emisor:'Molinos Sierra Alta S.A.',sub:'RUC 1790000000001 · Obligado a llevar contabilidad',
+      meta:[['Cliente','Panadería Arenas S.A.'],['Fecha de emisión',FHOY],['Autorización SRI','1512202601179•••••••••'],['Guía de remisión','001-003-000007712']],
+      cols:['Cód.','Descripción','Cant.','P. unit.','Total'],rows:[['HT-50','Harina de trigo panadera, saco 50 kg','120','40,00','4.800,00']],
+      tot:[['Subtotal 0 %','$ 4.800,00'],['IVA 15 %','$ 0,00'],['Valor total','$ 4.800,00']],pie:'Documento de ejemplo · proveedor ficticio'})},
     agente:{nom:'Agente lector',sis:'SRI en línea',url:'srienlinea.sri.gob.ec/comprobantes/recibidos',
-     pc:()=>OD({tema:'sri',app:'SRI en línea',menu:['Facturación electrónica','Declaraciones'],crumb:['Comprobantes electrónicos','Recibidos'],btns:[['','Descargar XML']],
+     pc:()=>OD({tema:'sri',tipo:'lista',n:3,faceta:'Diciembre 2026',app:'SRI en línea',menu:['Facturación electrónica','Declaraciones'],crumb:['Comprobantes electrónicos','Recibidos'],btns:[['','Descargar XML']],
       body:`<h4>Comprobantes recibidos</h4>`+odT(['Emisor','Número','Total'],'bRows','<tr><td>Lácteos del Norte</td><td>001-002-000004410</td><td>$ 612,00</td></tr><tr id="bR"><td>Molinos Sierra Alta</td><td>001-010-000018734</td><td>$ 4.800,00</td></tr><tr><td>Empaques Quito</td><td>002-001-000009127</td><td>$ 240,50</td></tr>')+'<div class="pc-chips" id="bDet"></div>'}),
      guion:async T=>{await T.log('Entra a los comprobantes recibidos del SRI','Ahí llegan todas las facturas electrónicas que te emiten.');
       await T.log('Abre la factura de Molinos Sierra Alta','Es la única nueva desde la última revisión.');await T.clic('#bR');
@@ -4147,19 +4291,19 @@ const H_COMPRA={
    {ic:'check',nom:'Revisión',corto:'Aprobado por ti',espera:{t:'Todo coincide. ¿Apruebas el pago?',p:'El agente comparó lo pedido, lo recibido y lo cobrado.',btn:'Sí, aprobar',extra:()=>mini([['Se pidió','120 qq a $40'],['Llegó a bodega','120 qq'],['Se cobra','120 qq a $40']])},haciendo:'Aprobando…',
     hecho:()=>'Pago aprobado por ti.',det:()=>'Si el precio o la cantidad no coincidieran, el agente se detiene y te avisa antes de tocar el inventario.'},
    {ic:'box',nom:'Inventario',corto:'Harina: 84 → 204 qq',
-    agente:{nom:'Agente de inventario',sis:'Odoo',url:'arenas.odoo.com/odoo/inventario/existencias',pc:()=>odInv('Bodega central',[['Harina de trigo (qq)','84','BOD/Insumos'],['Mantequilla (kg)','360','BOD/Frío'],['Azúcar (qq)','36','BOD/Insumos']]),
+    agente:{nom:'Agente de inventario',sis:'Odoo',url:'arenas.odoo.com/odoo/inventario/existencias',pc:()=>odInv('BOD/Existencias',[['Harina de trigo (qq)','84','BOD/Insumos','MP'],['Mantequilla (kg)','360','BOD/Frío','MP'],['Azúcar (qq)','36','BOD/Insumos','MP'],['Queso fresco (kg)','128','BOD/Frío','MP'],['Huevos (cubetas)','170','BOD/Frío','MP'],['Chocolate (kg)','44','BOD/Insumos','MP'],['Levadura (kg)','28','BOD/Frío','MP']]),
      guion:async T=>{await T.log('Abre Inventario en Odoo','Va a la bodega central, donde se recibió la harina.');
       await T.log('Suma 120 quintales de harina','Había 84. Quedan 204.');await T.escribe('#iR0','204');
-      await T.log('Pulsa «Aplicar»','La harina ya se puede usar en el plan de producción.');await T.clic('#iBtn');await T.ok('Existencias actualizadas');}},
+      await T.log('Pulsa «Aplicar todo»','La harina ya se puede usar en el plan de producción.');await T.clic('#iBtn');await T.ok('Existencias actualizadas');}},
     hecho:()=>'La harina ya está en el inventario.',cuerpo:()=>`<div class="inv2"><div><span>Harina de trigo</span><b>84 <i>→</i> 204 qq</b></div></div>`,det:()=>'El costo promedio de la harina se actualiza con el precio de esta compra.'},
    {ic:'home',nom:'Contabilidad',corto:'Deuda registrada',
     agente:{nom:'Agente contable',sis:'Odoo',url:'arenas.odoo.com/odoo/contabilidad/proveedores/nueva',
-     pc:()=>OD({app:'Contabilidad',menu:['Clientes','Proveedores','Contabilidad','Informes'],crumb:['Facturas de proveedor','Nueva'],btns:[['vBtn','Confirmar',1],['','Descartar']],est:['Borrador','Publicado'],
-      body:`<h4>Factura de proveedor</h4>`+odC([['Proveedor','vPro'],['Fecha','',FHOY],['N.º de factura','vNum'],['Vence','','en 30 días']])+odT(['Producto','Cantidad','Precio','Importe'],'vRows')+`<div class="od-tot">Total <b id="vTot">$ 0,00</b></div>`}),
+     pc:()=>OD({app:'Contabilidad',menu:['Tablero','Clientes','Proveedores','Contabilidad','Informes','Configuración'],crumb:['Contabilidad','Facturas de proveedor','Nueva'],btns:[['vBtn','Confirmar',1],['','Descartar']],est:['Borrador','Publicado'],
+      body:`<h4>Factura de proveedor <small>Borrador</small></h4>`+odC([['Proveedor','vPro'],['Fecha de factura','',FHOY],['N.º de factura','vNum'],['Fecha contable','',FHOY],['Autorización SRI','','1512202601179•••'],['Vencimiento','','30 días'],['Orden de compra','','P00081'],['Diario','','Facturas de proveedor']])+odTabs(['Líneas de factura','Apuntes contables','Retenciones','Otra información'])+odT(['Producto','Cuenta','Cantidad','UdM','Precio','Impuestos','Importe'],'vRows')+odTot('vTot','vSub')}),
      guion:async T=>{await T.log('Abre Contabilidad en Odoo','Va a facturas de proveedor.');
       await T.log('Escribe el proveedor y el número','Los mismos datos que leyó del SRI.');await T.escribe('#vPro','Molinos Sierra Alta');await T.escribe('#vNum','001-010-000018734');
-      await T.log('Registra la harina','120 quintales a $40,00.');await T.ir('#vRows');await T.fila('#vRows','<td>Harina de trigo (qq)</td><td>120</td><td>$ 40,00</td><td>$ 4.800,00</td>');await T.pon('#vTot','$ 4.800,00');
-      await T.log('Pulsa «Confirmar» y emite la retención','Queda la deuda con su vencimiento y el comprobante de retención.');await T.clic('#vBtn');await T.estado(1);await T.ok('Cuenta por pagar registrada');}},
+      await T.log('Registra la harina','120 quintales a $40,00.');await T.ir('#vRows');await T.fila('#vRows',odLin('[MP-101] Harina de trigo','1.1.05.01 Inventario de insumos','120,00','qq','40,00','$ 4.800,00'));await T.pon('#vSub','$ 4.800,00');await T.pon('#vTot','$ 4.800,00');
+      await T.log('Pulsa «Confirmar» y emite la retención','Queda la deuda con su vencimiento y el comprobante de retención.');await T.clic('#vBtn');await T.estado(1);await T.nota('Factura publicada. Retención emitida y enlazada a la orden P00081.');await T.ok('Cuenta por pagar registrada');}},
     hecho:()=>'La deuda con el proveedor ya está en la contabilidad.',det:()=>'Quedó la cuenta por pagar con su vencimiento y el comprobante de retención emitido.'}
   ],
   fin:'La harina está en bodega y en los libros. Tú diste dos clics de decisión; tres agentes hicieron el resto.',
@@ -4172,22 +4316,23 @@ const H_CIERRE={
   sub:'Termina el día en el local Gaspar. La cajera cuenta el efectivo; los agentes cuadran la caja, el banco y la contabilidad.',
   ticket:()=>`<span class="tk-l">Local Gaspar · Caja 1</span><h3>Ventas de hoy</h3>`+tkL([['Efectivo','$412,50'],['Tarjetas','$1.286,40'],['Transferencias','$164,00']])+`<div class="tk-t"><span>Total</span><b>$1.862,90</b></div><span class="tk-l">Según el sistema</span>`,
   pasos:[
-   {ic:'clock',nom:'Cierre',corto:'Faltan $2,00',espera:{t:'La cajera contó $410,50 en efectivo',p:'Es lo único que hace a mano: contar los billetes. El agente compara todo lo demás.',btn:'Cerrar la caja'},
+   {ic:'clock',nom:'Cierre',corto:'Faltan $2,00',espera:{t:'La cajera contó $410,50 en efectivo',p:'Es lo único que hace a mano: contar los billetes. El agente compara todo lo demás.',btn:'Cerrar la caja',
+     vis:()=>`<figure class="foto"><img src="img/cajera.jpg" alt="Cajera contando el efectivo al cierre"><figcaption><b>Efectivo contado: $410,50</b><span>Local Gaspar · Caja 1 · imagen ilustrativa</span></figcaption></figure>`},
     agente:{nom:'Agente de cierre',sis:'Odoo',url:'arenas.odoo.com/odoo/punto-de-venta/sesion/418',
-     pc:()=>OD({app:'Punto de venta',menu:['Sesiones','Órdenes','Informes'],crumb:['Sesiones','POS/00418'],btns:[['cBtn','Cerrar sesión',1],['','Ver órdenes']],est:['En curso','Control de cierre','Cerrada'],
-      body:`<h4>Sesión POS/00418 <small>Local Gaspar · Caja 1</small></h4>`+odT(['Forma de pago','Sistema','Contado','Diferencia'],'cRows',`<tr><td>Efectivo</td><td>$ 412,50</td><td><span class="pc-in pc-num" id="cEf"></span></td><td id="cD0"></td></tr><tr><td>Tarjetas</td><td>$ 1.286,40</td><td><span class="pc-in pc-num" id="cTa"></span></td><td id="cD1"></td></tr><tr><td>Transferencias</td><td>$ 164,00</td><td><span class="pc-in pc-num" id="cTr"></span></td><td id="cD2"></td></tr>`)}),
+     pc:()=>OD({app:'Punto de venta',menu:['Tablero','Órdenes','Productos','Informes','Configuración'],crumb:['Punto de venta','Sesiones','POS/00418'],stats:[['214','Órdenes'],['$ 1.862,90','Ventas'],['3','Formas de pago']],btns:[['cBtn','Cerrar sesión',1],['','Ver órdenes']],est:['En curso','Control de cierre','Cerrada'],
+      body:`<h4>Sesión POS/00418 <small>Local Gaspar · Caja 1</small></h4>`+odC([['Punto de venta','','Gaspar · Caja 1'],['Apertura','',FHOY+' 06:30'],['Responsable','','Cajera · turno tarde'],['Saldo inicial','','$ 50,00']])+odTabs(['Control de cierre','Órdenes','Movimientos de efectivo'])+odT(['Forma de pago','Sistema','Contado','Diferencia'],'cRows',`<tr><td>Efectivo</td><td>$ 412,50</td><td><span class="pc-in pc-num" id="cEf"></span></td><td id="cD0"></td></tr><tr><td>Tarjetas</td><td>$ 1.286,40</td><td><span class="pc-in pc-num" id="cTa"></span></td><td id="cD1"></td></tr><tr><td>Transferencias</td><td>$ 164,00</td><td><span class="pc-in pc-num" id="cTr"></span></td><td id="cD2"></td></tr>`)}),
      guion:async T=>{await T.log('Abre la sesión de caja en Odoo','Es la caja 1 del local Gaspar, la de hoy.');await T.estado(1);
       await T.log('Escribe el efectivo que contó la cajera','El sistema esperaba $412,50.');await T.escribe('#cEf','410,50');await T.marca('#cD0','− $ 2,00');
       await T.log('Revisa las tarjetas contra los vouchers','Suma los cobros del datáfono del día.');await T.escribe('#cTa','1.286,40');await T.marca('#cD1','$ 0,00');
       await T.log('Revisa las transferencias','Dos transferencias: $96,00 y $68,00.');await T.escribe('#cTr','164,00');await T.marca('#cD2','$ 0,00');
-      await T.log('Encuentra una diferencia de $2,00','No cierra la sesión por su cuenta: te pregunta qué hacer.');await T.ok('Diferencia de − $ 2,00 en efectivo');}},
+      await T.nota('Diferencia de − $ 2,00 en efectivo. En espera de aprobación.');await T.log('Encuentra una diferencia de $2,00','No cierra la sesión por su cuenta: te pregunta qué hacer.');await T.ok('Diferencia de − $ 2,00 en efectivo');}},
     hecho:()=>'Caja contada: faltan $2,00 en efectivo.',det:()=>'Tarjetas y transferencias cuadran al centavo. Solo el efectivo tiene diferencia.'},
    {ic:'check',nom:'Revisión',corto:'Aprobado por ti',espera:{t:'Faltan $2,00 en efectivo. ¿Lo registramos como faltante?',p:'Es un monto pequeño. Tú decides; el agente no ajusta dinero por su cuenta.',btn:'Sí, registrar el faltante',extra:()=>mini([['Esperado','$412,50'],['Contado','$410,50'],['Diferencia','− $2,00']])},haciendo:'Registrando tu decisión…',
     hecho:()=>'Faltante de $2,00 aprobado por ti.',det:()=>'La regla se puede ajustar: por ejemplo, que sobre $5,00 el aviso le llegue también al supervisor.'},
    {ic:'search',nom:'Banco',corto:'Banco conciliado',
     agente:{nom:'Agente de conciliación',sis:'Odoo',url:'arenas.odoo.com/odoo/contabilidad/conciliacion',
-     pc:()=>OD({app:'Contabilidad',menu:['Clientes','Proveedores','Contabilidad','Informes'],crumb:['Bancos','Conciliación'],btns:[['kBtn','Validar',1],['','Importar extracto']],
-      body:`<h4>Conciliación bancaria <small>Cuenta corriente</small></h4>`+odT(['Movimiento del banco','Importe','Coincide con','Estado'],'kRows',`<tr id="k0"><td>Lote tarjetas · Gaspar</td><td>$ 1.286,40</td><td>POS/00418 · Tarjetas</td><td id="kE0">Pendiente</td></tr><tr id="k1"><td>Transferencia recibida</td><td>$ 96,00</td><td>POS/00418 · Orden 0231</td><td id="kE1">Pendiente</td></tr><tr id="k2"><td>Transferencia recibida</td><td>$ 68,00</td><td>POS/00418 · Orden 0247</td><td id="kE2">Pendiente</td></tr>`)}),
+     pc:()=>OD({tipo:'lista',n:3,faceta:'Sin conciliar',app:'Contabilidad',menu:['Tablero','Clientes','Proveedores','Contabilidad','Informes','Configuración'],crumb:['Contabilidad','Bancos','Conciliación bancaria'],btns:[['kBtn','Validar',1],['','Importar extracto'],['','Reconciliación automática']],
+      body:odT(['Fecha','Movimiento del banco','Importe','Coincide con','Estado'],'kRows',`<tr class="od-grp"><td colspan="5">▾ Banco Pichincha · Cta. Cte. 21000•••• (3)</td></tr>`+`<tr id="k0"><td>${FHOY}</td><td>Lote tarjetas · Gaspar</td><td>$ 1.286,40</td><td>POS/00418 · Tarjetas</td><td id="kE0">Pendiente</td></tr><tr id="k1"><td>${FHOY}</td><td>Transferencia recibida</td><td>$ 96,00</td><td>POS/00418 · Orden 0231</td><td id="kE1">Pendiente</td></tr><tr id="k2"><td>${FHOY}</td><td>Transferencia recibida</td><td>$ 68,00</td><td>POS/00418 · Orden 0247</td><td id="kE2">Pendiente</td></tr>`)}),
      guion:async T=>{await T.log('Abre la conciliación bancaria en Odoo','Compara lo que dice el banco con lo que dice la caja.');
       await T.log('Empareja el lote de tarjetas','$1.286,40 en el banco y $1.286,40 en la caja.');await T.clic('#k0');await T.marca('#kE0','Conciliado');
       await T.log('Empareja las dos transferencias','Cada una con su orden de venta.');await T.clic('#k1');await T.marca('#kE1','Conciliado');await T.clic('#k2');await T.marca('#kE2','Conciliado');
@@ -4196,9 +4341,9 @@ const H_CIERRE={
    {ic:'home',nom:'Contabilidad',corto:'Día cerrado',
     agente:{nom:'Agente contable',sis:'Odoo',url:'arenas.odoo.com/odoo/contabilidad/asientos/nuevo',pc:odAsiento,
      guion:async T=>{await T.log('Abre Contabilidad en Odoo','Va a crear el asiento de cierre del día.');await T.escribe('#eDes','Cierre POS/00418 · Gaspar');
-      await T.log('Escribe lo que entró por cada forma de pago','Efectivo, tarjetas y transferencias.');await T.ir('#eRows');await T.fila('#eRows','<td>Caja</td><td>$ 410,50</td><td></td>');await T.fila('#eRows','<td>Tarjetas por cobrar</td><td>$ 1.286,40</td><td></td>');await T.fila('#eRows','<td>Bancos</td><td>$ 164,00</td><td></td>');
-      await T.log('Registra el faltante que aprobaste','$2,00 a faltantes de caja.');await T.fila('#eRows','<td>Faltantes de caja</td><td>$ 2,00</td><td></td>');await T.fila('#eRows','<td>Ventas del día</td><td></td><td>$ 1.862,90</td>');
-      await T.log('Pulsa «Publicar»','Debe y haber suman $1.862,90.');await T.clic('#eBtn');await T.estado(1);await T.ok('Cierre del día publicado');}},
+      await T.log('Escribe lo que entró por cada forma de pago','Efectivo, tarjetas y transferencias.');await T.ir('#eRows');await T.fila('#eRows','<td>1.1.01.01 Caja</td><td></td><td>'+($('#eDes')?$('#eDes').textContent:'')+'</td><td>$ 410,50</td><td></td>');await T.fila('#eRows','<td>1.1.03.02 Tarjetas por cobrar</td><td></td><td>'+($('#eDes')?$('#eDes').textContent:'')+'</td><td>$ 1.286,40</td><td></td>');await T.fila('#eRows','<td>1.1.02.01 Bancos</td><td></td><td>'+($('#eDes')?$('#eDes').textContent:'')+'</td><td>$ 164,00</td><td></td>');
+      await T.log('Registra el faltante que aprobaste','$2,00 a faltantes de caja.');await T.fila('#eRows','<td>5.2.09 Faltantes de caja</td><td></td><td>'+($('#eDes')?$('#eDes').textContent:'')+'</td><td>$ 2,00</td><td></td>');await T.fila('#eRows','<td>4.1.01 Ventas del día</td><td></td><td>'+($('#eDes')?$('#eDes').textContent:'')+'</td><td></td><td>$ 1.862,90</td>');
+      await T.log('Pulsa «Publicar»','Debe y haber suman $1.862,90.');await T.clic('#eBtn');await T.estado(1);await T.nota('Asiento publicado. Debe y haber cuadran.');await T.ok('Cierre del día publicado');}},
     hecho:()=>'El día quedó cerrado en la contabilidad.',det:()=>'El reporte de cierre llega al gerente por correo, con el faltante explicado.'}
   ],
   fin:'La caja quedó cerrada y cuadrada con el banco. Tú diste dos clics de decisión; tres agentes hicieron el resto.',
@@ -4209,32 +4354,40 @@ const H_PEDIDO={
   sub:'El chocolate está por acabarse en la bodega. Un agente lo detecta, tú apruebas el pedido y otro agente lo hace y lo envía.',
   ticket:()=>`<span class="tk-l">Bodega central</span><h3>Chocolate</h3>`+tkL([['En bodega','44 kg'],['Se usan al día','22 kg'],['Alcanza para','2 días']])+`<div class="tk-t"><span>Pedir</span><b>100 kg</b></div><span class="tk-l">Sugerido por el agente</span>`,
   pasos:[
-   {ic:'bell',nom:'Alerta',corto:'Chocolate para 2 días',espera:{t:'Un agente revisa la bodega cada hora',p:'Nadie tiene que acordarse de mirar el stock. Mira cómo lo revisa.',btn:'Revisar la bodega'},
-    agente:{nom:'Agente de inventario',sis:'Odoo',url:'arenas.odoo.com/odoo/inventario/existencias',pc:()=>odInv('Bodega central',[['Harina de trigo (qq)','204','BOD/Insumos'],['Mantequilla (kg)','360','BOD/Frío'],['Chocolate (kg)','44','BOD/Insumos']],1),
+   {ic:'bell',nom:'Alerta',corto:'Chocolate para 2 días',espera:{t:'Un agente revisa la bodega cada hora',p:'Nadie tiene que acordarse de mirar el stock. Mira cómo lo revisa.',btn:'Revisar la bodega',
+     vis:()=>docu({tipo:'ALERTA DE STOCK',num:'Bodega central',emisor:'Chocolate · cobertura 55 %',sub:'MP-115 · BOD/Insumos',
+      meta:[['En bodega','44 kg'],['Mínimo','60 kg'],['Uso diario','22 kg'],['Entrega del proveedor','2 días']],
+      cols:['Últimas compras','Proveedor','Cant.','P. unit.'],rows:[['28/11','Cacao Andino','100 kg','7,80'],['07/11','Cacao Andino','100 kg','7,95']],
+      tot:[['Alcanza para','2 días']],pie:'Datos de ejemplo'})},
+    agente:{nom:'Agente de inventario',sis:'Odoo',url:'arenas.odoo.com/odoo/inventario/existencias',pc:()=>odInv('BOD/Existencias',[['Harina de trigo (qq)','204','BOD/Insumos','MP'],['Mantequilla (kg)','360','BOD/Frío','MP'],['Chocolate (kg)','44','BOD/Insumos','MP'],['Queso fresco (kg)','128','BOD/Frío','MP'],['Huevos (cubetas)','170','BOD/Frío','MP'],['Azúcar (qq)','36','BOD/Insumos','MP']],1),
      guion:async T=>{await T.log('Abre Inventario en Odoo','Revisa las existencias de la bodega central.');
       await T.log('Compara cada insumo con lo que se usa al día','Harina y mantequilla alcanzan para más de una semana.');await T.ir('#iF0');await T.ir('#iF1');
       await T.log('Encuentra el chocolate en 44 kg','Se usan 22 kg al día: alcanza para 2 días.');await T.clic('#iF2');await T.pon('#bDet','<i>Chocolate: 44 kg</i><i>Uso: 22 kg al día</i><i>Alcanza 2 días</i>');
       await T.log('Calcula cuánto pedir','El proveedor entrega en 2 días. Sugiere 100 kg.');await T.pon('#bDet','<i>Chocolate: 44 kg</i><i>Uso: 22 kg al día</i><i>Alcanza 2 días</i><i>Sugerido: 100 kg</i>');await T.ok('Chocolate bajo el mínimo: sugiere pedir 100 kg');}},
     hecho:()=>'Chocolate bajo el mínimo: alcanza para 2 días.',det:()=>'El agente calculó el pedido con el consumo real de las últimas semanas y el tiempo de entrega del proveedor.'},
-   {ic:'check',nom:'Aprobación',corto:'Aprobado por ti',espera:{t:'¿Pedimos 100 kg de chocolate?',p:'El agente propone; tú decides la compra.',btn:'Sí, hacer el pedido',extra:()=>mini([['Proveedor','Cacao Andino'],['Precio','$7,80 el kg'],['Total','$780,00']])},haciendo:'Registrando tu aprobación…',
+   {ic:'check',nom:'Aprobación',corto:'Aprobado por ti',espera:{t:'¿Pedimos 100 kg de chocolate?',p:'El agente propone; tú decides la compra.',btn:'Sí, hacer el pedido',
+     vis:()=>docu({tipo:'ORDEN DE COMPRA',num:'Borrador',emisor:'Panadería Arenas S.A.',sub:'Para: Cacao Andino Cía. Ltda.',
+      meta:[['Fecha',FHOY],['Entrega','en 2 días · Bodega central'],['Pago','30 días'],['Solicita','Agente de inventario']],
+      cols:['Cód.','Descripción','Cant.','P. unit.','Total'],rows:[['MP-115','Chocolate cobertura 55 %','100 kg','7,80','780,00']],
+      tot:[['Subtotal 0 %','$ 780,00'],['Valor total','$ 780,00']],pie:'Documento de ejemplo · proveedor ficticio'})},haciendo:'Registrando tu aprobación…',
     hecho:()=>'Pedido de $780,00 aprobado por ti.',det:()=>'Cacao Andino es un proveedor de ejemplo. El agente elige el último proveedor con mejor precio.'},
    {ic:'cart',nom:'Orden',corto:'Orden P00087',
     agente:{nom:'Agente de compras',sis:'Odoo',url:'arenas.odoo.com/odoo/compras/nueva',
-     pc:()=>OD({app:'Compras',menu:['Órdenes','Productos','Informes'],crumb:['Solicitudes de presupuesto','Nueva'],btns:[['oBtn','Confirmar pedido',1],['oEnv','Enviar por correo']],est:['Solicitud','Orden de compra'],
-      body:`<h4>Orden de compra <small id="oNum">Nueva</small></h4>`+odC([['Proveedor','oPro'],['Fecha','',FHOY],['Entrega','oEnt'],['Recibir en','','Bodega central']])+odT(['Producto','Cantidad','Precio','Importe'],'oRows')+`<div class="od-tot">Total <b id="oTot">$ 0,00</b></div>`}),
+     pc:()=>OD({app:'Compras',menu:['Órdenes','Productos','Informes','Configuración'],crumb:['Compras','Solicitudes de presupuesto','Nueva'],btns:[['oBtn','Confirmar pedido',1],['oEnv','Enviar por correo'],['','Imprimir'],['','Cancelar']],est:['Solicitud','Orden de compra'],
+      body:`<h4>Orden de compra <small id="oNum">Nueva</small></h4>`+odC([['Proveedor','oPro'],['Fecha límite','',FHOY],['Entrega prevista','oEnt'],['Recibir en','','BOD: Recepciones'],['Referencia de proveedor','',''],['Comprador','','Agente de compras'],['Moneda','','USD'],['Plazo de pago','','30 días']])+odTabs(['Productos','Otra información','Alternativas'])+odT(['Producto','Descripción','Cantidad','UdM','Precio','Impuestos','Importe'],'oRows')+odTot('oTot','oSub')}),
      guion:async T=>{await T.log('Abre Compras en Odoo','Crea una orden de compra nueva.');
       await T.log('Escribe el proveedor y la entrega','Cacao Andino entrega en 2 días.');await T.escribe('#oPro','Cacao Andino');await T.escribe('#oEnt','en 2 días');
-      await T.log('Agrega 100 kg de chocolate','A $7,80 el kilo, el precio de la última compra.');await T.ir('#oRows');await T.fila('#oRows','<td>Chocolate (kg)</td><td>100</td><td>$ 7,80</td><td>$ 780,00</td>');await T.pon('#oTot','$ 780,00');
-      await T.log('Pulsa «Confirmar pedido»','La solicitud pasa a ser una orden de compra.');await T.clic('#oBtn');await T.estado(1);await T.pon('#oNum','P00087');await T.ok('Orden de compra P00087 confirmada');H.orden=$('#pcEsc .od')?$('#pcEsc .od').outerHTML:'';}},
+      await T.log('Agrega 100 kg de chocolate','A $7,80 el kilo, el precio de la última compra.');await T.ir('#oRows');await T.fila('#oRows',odLin('[MP-115] Chocolate','Cobertura 55 %','100,00','kg','7,80','$ 780,00'));await T.pon('#oSub','$ 780,00');await T.pon('#oTot','$ 780,00');
+      await T.log('Pulsa «Confirmar pedido»','La solicitud pasa a ser una orden de compra.');await T.clic('#oBtn');await T.estado(1);await T.pon('#oNum','P00087');await T.nota('Solicitud confirmada: ahora es la orden P00087.');await T.ok('Orden de compra P00087 confirmada');}},
     hecho:()=>'Orden de compra P00087 creada.',det:()=>'Cuando llegue el chocolate, la recepción y la factura se cruzan contra esta orden.'},
    {ic:'send',nom:'Envío',corto:'Enviada al proveedor',
     agente:{nom:'Agente de compras',sis:'Odoo',url:'arenas.odoo.com/odoo/compras/P00087',
-     pc:()=>OD({app:'Compras',menu:['Órdenes','Productos','Informes'],crumb:['Órdenes de compra','P00087'],btns:[['mBtn','Enviar',1],['','Cancelar']],est:['Solicitud','Orden de compra'],
-      body:`<h4>Enviar orden <small>P00087</small></h4>`+odC([['Para','mPara'],['Adjunto','','P00087.pdf'],['Asunto','mAsu'],['Total','','$ 780,00']])+`<div class="od-msg" id="mTxt"></div>`}),
+     pc:()=>OD({app:'Compras',menu:['Órdenes','Productos','Informes','Configuración'],crumb:['Compras','Órdenes de compra','P00087'],stats:[['1','Recepción'],['0','Facturas']],notas:[['Agente de IA','hace 1 min','Solicitud confirmada: ahora es la orden P00087.']],btns:[['mBtn','Enviar',1],['','Cancelar']],est:['Solicitud','Orden de compra'],
+      body:`<h4>Enviar orden <small>P00087</small></h4>`+odC([['Destinatarios','mPara'],['Plantilla','','Compras: enviar orden'],['Asunto','mAsu'],['Adjunto','','P00087.pdf (48 KB)']])+odTabs(['Redactar correo'])+`<div class="od-msg" id="mTxt"></div>`}),
      guion:async T=>{await T.estado(1);await T.log('Abre la orden P00087','Es la que acaba de confirmar.');
       await T.log('Escribe a quién va el correo','Toma el contacto de compras del proveedor.');await T.escribe('#mPara','Cacao Andino · Pedidos');await T.escribe('#mAsu','Orden de compra P00087');
       await T.log('Redacta el mensaje','Corto y con lo necesario: qué, cuánto y cuándo.');await T.escribe('#mTxt','Buenos días. Adjuntamos la orden P00087 por 100 kg de chocolate, para entrega en 2 días en la bodega central. Gracias.');
-      await T.log('Pulsa «Enviar»','El proveedor recibe la orden en PDF.');await T.clic('#mBtn');await T.ok('Orden enviada a Cacao Andino');}},
+      await T.log('Pulsa «Enviar»','El proveedor recibe la orden en PDF.');await T.clic('#mBtn');await T.nota('Correo enviado a Cacao Andino con la orden en PDF.');await T.ok('Orden enviada a Cacao Andino');}},
     hecho:()=>'La orden ya está en el correo del proveedor.',det:()=>'El agente avisará si el proveedor no confirma la entrega.'}
   ],
   fin:'El chocolate está pedido antes de que falte. Tú diste dos clics de decisión; dos agentes hicieron el resto.',
@@ -4245,7 +4398,7 @@ function hLimpia(){H.run++;H.tm.forEach(clearTimeout);H.tm=[];H.pausa=false;}
 function hReinicia(caso){hLimpia();if(caso)H.caso=caso;H.paso=0;H.est='espera';H.o=null;H.f=null;H.logs={};H_CASOS[H.caso].inicio();}
 function pcEscala(){
   const b=$('#pcBody'),e=$('#pcEsc');if(!b||!e)return;const mov=innerWidth<=900,cw=b.clientWidth;let s,W,A;
-  if(mov){W=470;A=400;s=cw/W;b.style.height=A*s+'px';}else{b.style.height='';const ch=b.clientHeight;s=Math.min(cw/660,ch/400,1.7);W=cw/s;A=ch/s;}
+  if(mov){W=600;A=530;s=cw/W;b.style.height=A*s+'px';}else{b.style.height='';const ch=b.clientHeight;s=Math.min(cw/800,ch/505,1.5);W=cw/s;A=ch/s;}
   H.s=s;e.style.width=W+'px';e.style.height=A+'px';e.style.transform=`scale(${s})`;e.classList.toggle('mov',mov);
 }
 addEventListener('resize',pcEscala);
